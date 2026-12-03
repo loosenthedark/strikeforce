@@ -9,7 +9,7 @@
 
     <link rel="shortcut icon" href="assets/images/flash.svg" type="image/png">
 
-    <script src="https://kit.fontawesome.com/71d4e68da2.js" crossorigin="anonymous"></script>
+    <script src="https://kit.fontawesome.com/cf266d4c78.js" crossorigin="anonymous"></script>
 
     <link rel="stylesheet" href="assets/css/toolkit-inverse.css">
     <link rel="stylesheet" href="assets/css/application.css">
@@ -138,9 +138,9 @@
                                             <th class="header sorter-false pl-1"></th>
                                             <th class="header sorter-last-name pr-2 column-name"></th>
                                             <th class="header text-center pl-2 pr-2"></th>
-                                            <th class="header text-center pl-1 pr-3">Goals</th>
-                                            <th class="header text-center pl-2 pr-3">Pens</th>
-                                            <th class="header text-center pl-1 pr-3">Goals<br> (excl.<br class='d-xl-none'> pens)</th>
+                                            <th class="header text-center pl-1 pr-3 column-goals-or-points">Goals</th>
+                                            <th class="header text-center pl-2 pr-3 column-pens-or-ppg">Pens</th>
+                                            <th class="header text-center pl-1 pr-3 column-goals-minus-pens-or-ppg-per-100m">Goals<br> (excl.<br class='d-md-none'> pens)</th>
                                         </tr>
                                     </thead>
                                     <tbody id='leaderboard-body'>
@@ -166,13 +166,13 @@
                                             <th class="header sorter-false pl-1" scope='col' rowspan="2"></th>
                                             <th class="header sorter-last-name pr-2" scope='col' rowspan="2"></th>
                                             <th class="header text-center pl-2 pr-2" scope='col' rowspan="2"></th>
-                                            <th class="header text-center pl-1 pr-3" rowspan="2" scope='col'>Goals</th>
-                                            <th class="header text-center pl-2 pr-3" scope='col' colspan="2">Per game</th>
+                                            <th class="header text-center pl-1 pr-3 column-goals-or-points" rowspan="2" scope='col'>Goals</th>
+                                            <th class="header text-center pl-2 pr-3 pr-md-2" scope='col' colspan="2">Per<span class="d-none d-md-inline"> Premier League</span> game</th>
                                         </tr>
                                         <tr class='leaderboard-table-header-row'>
 
                                             <th class="header text-center pl-2 pr-3 table-border-left table-backdrop-contrast" scope='col'>Goals</th>
-                                            <th class="header text-center pl-1 pr-3 table-backdrop-contrast" scope='col'>Goals<br> (excl.<br class='d-xl-none'> pens)</th>
+                                            <th class="header text-center pl-1 pr-3 table-backdrop-contrast" scope='col'>Goals<br> (excl.<br class='d-md-none'> pens)</th>
                                         </tr>
                                     </thead>
                                     <tbody id='leaderboard-body-strikerate'>
@@ -198,13 +198,13 @@
                                             <th class="header sorter-false pl-1" scope='col' rowspan="2"></th>
                                             <th class="header sorter-last-name pr-2" scope='col' rowspan="2"></th>
                                             <th class="header text-center pl-2 pr-2" scope='col' rowspan="2"></th>
-                                            <th class="header text-center pl-1 pr-3" rowspan="2" scope='col'>Goals</th>
-                                            <th class="header text-center pl-2 pr-3" id='perPane' scope='col' colspan="2">Per €1m</th>
+                                            <th class="header text-center pl-1 pr-3 column-goals-or-points" rowspan="2" scope='col'>Goals</th>
+                                            <th class="header text-center pl-2 pr-3" id='perPane' scope='col' colspan="2">Per €1m <span class="d-none d-md-inline">market value</span></th>
                                         </tr>
                                         <tr class='leaderboard-table-header-row'>
 
                                             <th class="header text-center pl-2 pr-3 table-border-left table-backdrop-contrast" scope='col'>Goals</th>
-                                            <th class="header text-center pl-1 pr-3 table-backdrop-contrast" scope='col'>Goals<br> (excl.<br class='d-xl-none'> pens)</th>
+                                            <th class="header text-center pl-1 pr-3 table-backdrop-contrast" scope='col'>Goals<br> (excl.<br class='d-md-none'> pens)</th>
                                         </tr>
                                     </thead>
                                     <tbody id='leaderboard-body-strikevalue'>

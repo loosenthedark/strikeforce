@@ -92,7 +92,100 @@ $(document).ready(function () {
 
       // function for rendering scorer summary data with main image + name in header pane, followed by tabinated nav with three data panels: Summary (static), StrikeRate (interactive) and StrikeValue (interactive)
       function scorerSummary(profile, value, goals, _goals, goals_, gpm, _gpm) {
-        return `<div class="col-12 statcard-img border-bottom-0 px-0"><img class="d-block mx-auto mt-4 mb-3" src="${profile.playerImage}" alt="${profile.playerName}" height="auto" width="180"><div class="col-12 mb-4 px-0 border-top-0 statcard-img-name text-center"><h3>${profile.playerName}</h3></div></div><nav class="iconav mt-0 px-0 mb-0 col-12"><div class="iconav-slider row"><div class="col-12"><ul class="row nav nav-pills iconav-nav mx-auto" id="scorers-tab" role="tablist"><li class="nav-item px-0 col-4" role="presentation"><a class="nav-link nav-link-scorers active" id="scorers-players-tab" href="#scorers-players" title="Load summary dashboard" role="tab" aria-controls="scorers-players" aria-selected="true" data-toggle="pill"><span class="icon iconav-icon icon-list"></span><small class="iconav-nav-label">Summary</small></a></li><li class="nav-item ml-0 px-0 col-4" role="presentation"><a class="nav-link nav-link-scorers" id="scorers-strikerate-tab" href="#scorers-strikerate" title="Load StrikeRate dashboard" role="tab" aria-controls="scorers-strikerate" aria-selected="false" data-toggle="pill"><span class="icon iconav-icon icon-circular-graph"></span><small class="iconav-nav-label">StrikeRate</small></a></li><li class="nav-item ml-0 px-0 col-4" role="presentation"><a class="nav-link nav-link-scorers" id="scorers-strikevalue-tab" href="#scorers-strikevalue" title="Load StrikeValue dashboard" role="tab" aria-controls="scorers-strikevalue" aria-selected="false" data-toggle="pill"><span class="icon iconav-icon icon-line-graph"></span><small class="iconav-nav-label">StrikeValue</small></a></li></ul></div></div></nav><div class="col-12 px-0 tab-content statcard-body-wrapper" id="scorers-tab-content"><div class="row statcard-body-row mx-0 tab-pane fade show active" id="scorers-players" role="tabpanel" aria-labelledby="scorers-players-tab"><div class="col-12 border-top-0 py-1 py-lg-3 statcard-body"><div class="row statcard-row statcard p-3 py-md-4"><div class="col-4 statcard-col text-center"><h4 class="statcard-stat statcard-number">${profile.age}</h4><span class="statcard-desc">Age</span></div><div class="col-4 statcard-col"></div><div class="col-4 statcard-col text-center"><h4 class="statcard-stat statcard-number">${profile.playerShirtNumber}</h4><span class="statcard-desc">Number</span></div></div><div class="row statcard-row statcard px-3 py-md-2 py-lg-3"><div class="crest-box col-4 px-0 statcard-col d-flex"><img src="${profile.clubImage}" alt="${profile.club}" width="50%"></div><div class="user-box col-4 py-3 py-md-2 px-0 statcard-col d-flex"><span class="icon icon-user d-flex"></span></div><div class="crest-box col-4 px-0 statcard-col d-flex"><img src="${profile.countryImage}" alt="${profile.country}" width="40%"></div></div><div class="row statcard-row statcard p-3 py-md-4"><div class="col-4 statcard-col text-center"><h4 class="statcard-stat statcard-number">${goals}</h4><span class="statcard-desc">Goals</span></div><div class="col-4 statcard-col"></div><div class="col-4 statcard-col text-center"><h4 class="statcard-stat statcard-number" id="statcard-player-value-stat">€${value}m</h4><span class="statcard-desc">Value</span></div></div></div></div><div class="statcard-body-container tab-pane fade show" id="scorers-strikerate" role="tabpanel" aria-labelledby="scorers-strikerate-tab"><div class="row statcard-body-row mx-0"><button type="button" class='d-block px-md-4 py-md-2 mx-auto mt-3 mt-md-4 mb-2 mb-md-3 btn btn-sm btn-pill btn-warning' id="toggle-pens">Exclude pens</button><div class="col-12 border-top-0 statcard-body statcard-canvas px-4 pb-4 pt-1"><canvas id="myChart"></canvas></div></div></div><div class="statcard-body-container tab-pane fade show" id="scorers-strikevalue" role="tabpanel" aria-labelledby="scorers-strikevalue-tab"><div class="row statcard-body-row mx-0"><button type="button" class='d-block px-md-4 py-md-2  mx-auto mt-3 mt-md-4 mb-2 mb-md-3 btn btn-sm btn-pill btn-secondary' id="toggle-penz">Exclude pens</button><div class="col-12 border-top-0 statcard-body statcard-canvas px-4 pb-4 pt-1"><canvas id="mySecondChart"></canvas></div></div></div></div><script>var ctx = document.getElementById('myChart').getContext('2d');var chart = new Chart(ctx, {type: 'doughnut',data: {datasets: [{data: [${_goals}, 1.08 - ${_goals}],backgroundColor: ['#1bc98e', '#252830'],borderColor: ['#fff', '#252830'],borderAlign: 'inner'}]}, options: {responsive:true, cutoutPercentage: 60, maintainAspectRatio: false, title: {display: true,position: 'bottom',fontSize: 20, fontStyle: 'normal', text: '${_goals} goals per game',fontColor: '#fff'}, legend: {display: false}, tooltips: {callbacks: {label: function(tooltipItem) {return tooltipItem.yLabel;}}}}}); var pensToggler = document.getElementById('toggle-pens'); function resetStrikeRatePane() {pensToggler.innerText = 'Exclude pens';pensToggler.classList.add('btn-warning'); pensToggler.classList.remove('btn-success'); chart.config.data.datasets[0].data = [${_goals}, 1.08 - ${_goals}]; chart.config.data.datasets[0].backgroundColor = ['#1bc98e', '#252830'];chart.config.options.title.text = '${_goals} goals per game';chart.update();} let scorersPlayersTabsArray = document.querySelectorAll(".nav-link-scorers");scorersPlayersTabsArray.forEach(function(tab) {tab.addEventListener("click", resetStrikeRatePane);});pensToggler.addEventListener('click', function() {this.classList.toggle('btn-warning');this.classList.toggle('btn-success');if(this.classList.contains('btn-success')) {this.innerText = 'Include pens';chart.config.data.datasets[0].data = [${goals_}, 1.08 - ${goals_}];chart.config.data.datasets[0].backgroundColor = ['#e4d836', '#252830'];chart.config.options.title.text = '${goals_} goals per game';chart.update();} else {this.innerText = 'Exclude pens';chart.config.data.datasets[0].data = [${_goals}, 1.08 - ${_goals}];chart.config.data.datasets[0].backgroundColor = ['#1bc98e', '#252830'];chart.config.options.title.text = '${_goals} goals per game';chart.update();};});var _ctx = document.getElementById('mySecondChart').getContext('2d'); var _chart = new Chart(_ctx, {type: 'doughnut',data: {datasets: [{data: [${gpm}, 4.0 - ${gpm}],backgroundColor: ['#9f86ff', '#252830'],borderColor: ['#fff', '#252830'],borderAlign: 'inner'}]},options: {responsive:true, cutoutPercentage: 60, maintainAspectRatio: false, title: {display: true,position: 'bottom',fontSize: 20,fontStyle: 'normal',text: '${gpm} goals per €1m',fontColor: '#fff'}, legend: {display: false}, tooltips: {callbacks: {label: function(tooltipItem) {return tooltipItem.yLabel;}}}}});var penzToggler = document.getElementById('toggle-penz');function resetStrikeValuePane() {penzToggler.innerText = 'Exclude pens';penzToggler.classList.add('btn-secondary');penzToggler.classList.remove('btn-info');_chart.config.data.datasets[0].data = [${gpm}, 4.0 - ${gpm}];_chart.config.data.datasets[0].backgroundColor = ['#9f86ff', '#252830'];_chart.config.options.title.text = '${gpm} goals per €1m';_chart.update();}scorersPlayersTabsArray.forEach(function(tab) {tab.addEventListener("click", resetStrikeValuePane);});penzToggler.addEventListener('click', function() {this.classList.toggle('btn-secondary');this.classList.toggle('btn-info');if(this.classList.contains('btn-info')) {this.innerText = 'Include pens';_chart.config.data.datasets[0].data = [${_gpm}, 4.0 - ${_gpm}];_chart.config.data.datasets[0].backgroundColor = ['#f5f5f5', '#252830'];_chart.config.options.title.text = '${_gpm} goals per €1m';_chart.update();} else {this.innerText = 'Exclude pens';_chart.config.data.datasets[0].data = [${gpm}, 4.0 - ${gpm}];_chart.config.data.datasets[0].backgroundColor = ['#9f86ff', '#252830'];_chart.config.options.title.text = '${gpm} goals per €1m';_chart.update();};});</script>`;
+        return `<div class="col-12 statcard-img border-bottom-0 px-0">
+    <img class="d-block mx-auto mt-4 mb-3" src="${profile.portraitUrl}" alt="${profile.name}" height="auto" width="180">
+    <div class="col-12 mb-4 px-0 border-top-0 statcard-img-name text-center">
+        <h3>${profile.name}</h3>
+    </div>
+</div>
+<nav class="iconav mt-0 px-0 mb-0 col-12">
+    <div class="iconav-slider row">
+        <div class="col-12">
+            <ul class="row nav nav-pills iconav-nav mx-auto" id="scorers-tab" role="tablist">
+                <li class="nav-item px-0 col-4" role="presentation">
+                    <a class="nav-link nav-link-scorers active" id="scorers-players-tab" href="#scorers-players" title="Load summary dashboard" role="tab" aria-controls="scorers-players" aria-selected="true" data-toggle="pill">
+                        <span class="icon iconav-icon icon-list"></span>
+                        <small class="iconav-nav-label">Summary</small>
+                    </a>
+                </li>
+                <li class="nav-item ml-0 px-0 col-4" role="presentation">
+                    <a class="nav-link nav-link-scorers" id="scorers-strikerate-tab" href="#scorers-strikerate" title="Load StrikeRate dashboard" role="tab" aria-controls="scorers-strikerate" aria-selected="false" data-toggle="pill">
+                        <span class="icon iconav-icon icon-circular-graph"></span>
+                        <small class="iconav-nav-label">StrikeRate</small>
+                    </a>
+                </li>
+                <li class="nav-item ml-0 px-0 col-4" role="presentation">
+                    <a class="nav-link nav-link-scorers" id="scorers-strikevalue-tab" href="#scorers-strikevalue" title="Load StrikeValue dashboard" role="tab" aria-controls="scorers-strikevalue" aria-selected="false" data-toggle="pill">
+                        <span class="icon iconav-icon icon-line-graph"></span>
+                        <small class="iconav-nav-label">StrikeValue</small>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<div class="col-12 px-0 tab-content statcard-body-wrapper" id="scorers-tab-content">
+    <div class="row statcard-body-row mx-0 tab-pane fade show active" id="scorers-players" role="tabpanel" aria-labelledby="scorers-players-tab">
+        <div class="col-12 border-top-0 py-lg-3 statcard-body">
+            <div class="row statcard-row statcard p-3 py-md-4">
+                <div class="col-5 col-md-4 px-0 statcard-col text-center">
+                    <h4 class="statcard-stat statcard-number">${profile.lifeDates.age}</h4>
+                    <span class="statcard-desc">Age</span>
+                </div><div class="col-2 col-md-4 statcard-col"></div>
+                <div class="col-5 col-md-4 px-0 statcard-col text-center">
+                    <h4 class="statcard-stat statcard-number">${goals}</h4>
+                    <span class="statcard-desc">Premier League goals</span>
+                </div>
+            </div>
+            <div class="row statcard-row statcard px-3 py-md-2 py-lg-3">
+                <div class="crest-box col-4 px-0 statcard-col d-flex">
+                    <img src="${profile.clubAssignments[0].club.image}" alt="${profile.clubAssignments[0].club.name} badge" width="50%" />
+                </div>
+                <div class="user-box col-4 py-3 py-md-2 px-0 statcard-col d-flex">
+                    <span class="icon icon-user d-flex"></span>
+                </div>
+                <div class="crest-box col-4 px-0 statcard-col d-flex">
+                    <img src="${profile.nationalityDetails.nationalities.nationality.image}" alt="${profile.nationalityDetails.nationalities.nationality.name} flag" width="40%" />
+                </div>
+            </div>
+            <div class="row statcard-row statcard p-3 py-md-4">
+                <div class="col-5 col-md-4 px-0 statcard-col text-center">
+                    <h4 class="statcard-stat statcard-number">€${value / 1000000}m</h4>
+                    <span class="statcard-desc">Market value</span>
+                </div>
+                <div class="col-2 col-md-4 statcard-col"></div>
+                <div class="col-5 col-md-4 px-0 statcard-col text-center">
+                    <h4 class="statcard-stat statcard-number" id="statcard-player-value-stat">
+                        ${new Date(
+                          profile.marketValueDetails.current.determined,
+                        ).toLocaleDateString(undefined, {
+                          day: "numeric",
+                          month: "numeric",
+                          year: "2-digit",
+                        })}
+                    </h4>
+                    <span class="statcard-desc">Value last updated</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="statcard-body-container tab-pane fade show" id="scorers-strikerate" role="tabpanel" aria-labelledby="scorers-strikerate-tab">
+        <div class="row statcard-body-row mx-0">
+            <button type="button" class='d-block px-md-4 py-md-2 mx-auto mt-3 mt-md-4 mb-2 mb-md-3 btn btn-sm btn-pill btn-warning' id="toggle-pens">Exclude pens</button>
+            <div class="col-12 border-top-0 statcard-body statcard-canvas px-4 pb-4 pt-1">
+                <canvas id="myChart"></canvas>
+            </div>
+        </div>
+    </div>
+    <div class="statcard-body-container tab-pane fade show" id="scorers-strikevalue" role="tabpanel" aria-labelledby="scorers-strikevalue-tab">
+        <div class="row statcard-body-row mx-0">
+            <button type="button" class='d-block px-md-4 py-md-2  mx-auto mt-3 mt-md-4 mb-2 mb-md-3 btn btn-sm btn-pill btn-secondary' id="toggle-penz">Exclude pens</button>
+            <div class="col-12 border-top-0 statcard-body statcard-canvas px-4 pb-4 pt-1">
+                <canvas id="mySecondChart"></canvas>
+            </div>
+        </div>
+    </div>
+</div><script>var ctx = document.getElementById('myChart').getContext('2d');var chart = new Chart(ctx, {type: 'doughnut',data: {datasets: [{data: [${_goals}, 1.08 - ${_goals}],backgroundColor: ['#1bc98e', '#252830'],borderColor: ['#fff', '#252830'],borderAlign: 'inner'}]}, options: {responsive:true, cutoutPercentage: 60, maintainAspectRatio: false, title: {display: true,position: 'bottom',fontSize: 20, fontStyle: 'normal', text: '${_goals} goals per game',fontColor: '#fff'}, legend: {display: false}, tooltips: {callbacks: {label: function(tooltipItem) {return tooltipItem.yLabel;}}}}}); var pensToggler = document.getElementById('toggle-pens'); function resetStrikeRatePane() {pensToggler.innerText = 'Exclude pens';pensToggler.classList.add('btn-warning'); pensToggler.classList.remove('btn-success'); chart.config.data.datasets[0].data = [${_goals}, 1.08 - ${_goals}]; chart.config.data.datasets[0].backgroundColor = ['#1bc98e', '#252830'];chart.config.options.title.text = '${_goals} goals per game';chart.update();} let scorersPlayersTabsArray = document.querySelectorAll(".nav-link-scorers");scorersPlayersTabsArray.forEach(function(tab) {tab.addEventListener("click", resetStrikeRatePane);});pensToggler.addEventListener('click', function() {this.classList.toggle('btn-warning');this.classList.toggle('btn-success');if(this.classList.contains('btn-success')) {this.innerText = 'Include pens';chart.config.data.datasets[0].data = [${goals_}, 1.08 - ${goals_}];chart.config.data.datasets[0].backgroundColor = ['#e4d836', '#252830'];chart.config.options.title.text = '${goals_} goals per game';chart.update();} else {this.innerText = 'Exclude pens';chart.config.data.datasets[0].data = [${_goals}, 1.08 - ${_goals}];chart.config.data.datasets[0].backgroundColor = ['#1bc98e', '#252830'];chart.config.options.title.text = '${_goals} goals per game';chart.update();};});var _ctx = document.getElementById('mySecondChart').getContext('2d'); var _chart = new Chart(_ctx, {type: 'doughnut',data: {datasets: [{data: [${gpm}, 4.0 - ${gpm}],backgroundColor: ['#9f86ff', '#252830'],borderColor: ['#fff', '#252830'],borderAlign: 'inner'}]},options: {responsive:true, cutoutPercentage: 60, maintainAspectRatio: false, title: {display: true,position: 'bottom',fontSize: 20,fontStyle: 'normal',text: '${gpm} goals per €1m',fontColor: '#fff'}, legend: {display: false}, tooltips: {callbacks: {label: function(tooltipItem) {return tooltipItem.yLabel;}}}}});var penzToggler = document.getElementById('toggle-penz');function resetStrikeValuePane() {penzToggler.innerText = 'Exclude pens';penzToggler.classList.add('btn-secondary');penzToggler.classList.remove('btn-info');_chart.config.data.datasets[0].data = [${gpm}, 4.0 - ${gpm}];_chart.config.data.datasets[0].backgroundColor = ['#9f86ff', '#252830'];_chart.config.options.title.text = '${gpm} goals per €1m';_chart.update();}scorersPlayersTabsArray.forEach(function(tab) {tab.addEventListener("click", resetStrikeValuePane);});penzToggler.addEventListener('click', function() {this.classList.toggle('btn-secondary');this.classList.toggle('btn-info');if(this.classList.contains('btn-info')) {this.innerText = 'Include pens';_chart.config.data.datasets[0].data = [${_gpm}, 4.0 - ${_gpm}];_chart.config.data.datasets[0].backgroundColor = ['#f5f5f5', '#252830'];_chart.config.options.title.text = '${_gpm} goals per €1m';_chart.update();} else {this.innerText = 'Exclude pens';_chart.config.data.datasets[0].data = [${gpm}, 4.0 - ${gpm}];_chart.config.data.datasets[0].backgroundColor = ['#9f86ff', '#252830'];_chart.config.options.title.text = '${gpm} goals per €1m';_chart.update();};});</script>`;
       }
 
       // Load custom spinner while data is being retrieved from scorer API endpoints
@@ -104,20 +197,21 @@ $(document).ready(function () {
           constructor() {
             this.async = true;
             this.crossDomain = true;
-            this.url = "https://transfermarket.p.rapidapi.com/";
+            this.url =
+              "https://transfermarkt9.p.rapidapi.com/api/transfermarkt/v1/";
             this.method = "GET";
             this.headers = {
               "x-rapidapi-key":
                 "750dd332b2msh2ea2cd6530f8ce8p182023jsn0aa726d7814f",
-              "x-rapidapi-host": "transfermarket.p.rapidapi.com",
+              "x-rapidapi-host": "transfermarkt9.p.rapidapi.com",
             };
           }
         }
         const getScorerID = new scorerSettings();
-        getScorerID.url += `search?query=${scorerName}`;
+        getScorerID.url += `search/players?query=${scorerName}`;
         $.ajax(getScorerID).done(function (response) {
           var scorerID;
-          if (response.count.players === 0) {
+          if (response.count?.players === 0) {
             // Hide pill buttons while page is loading scorer data
             $("#pills-tab").addClass("d-none");
             playerMatchList.innerHTML = renderSpinner();
@@ -134,24 +228,23 @@ $(document).ready(function () {
 
           // Use this scorer ID variable in two further API calls
           const getScorerValue = new scorerSettings();
-          getScorerValue.url = `https://transfermarket.p.rapidapi.com/players/get-market-value?id=${scorerID}`;
+          getScorerValue.url += `player/market-value?player_id=${scorerID}`;
 
           const getScorerProfile = new scorerSettings();
-          getScorerProfile.url = `https://transfermarket.p.rapidapi.com/players/get-profile?id=${scorerID}`;
+          getScorerProfile.url += `player/details?player_id=${scorerID}`;
 
           // Also make a further call to locally-stored .json file
           $.when(
             $.ajax(getScorerValue),
             $.ajax(getScorerProfile),
-            $.ajax("assets/data/playerdata.json")
+            $.ajax("assets/data/playerdata.json"),
           ).then(
             // function to handle responses from API calls
             function (responseValue, responseProfile, responseGoals) {
               var goals, goalsPer90, goalsMinusPensPer90, gPerM, _gPerM;
               // code block adapted from https://stackoverflow.com/questions/31489413/remove-last-3-characters-of-string-or-number-in-javascript/45165923
-              var currentMarketValue = responseValue[0].marketValueDevelopment[0].marketValue
-                .replace(",", ".")
-                .slice(0, -1);
+              var currentMarketValue =
+                responseValue[0].current.marketValue.value;
               var roundedMarketValue;
               if (scorerID === "49542") {
                 currentMarketValue = 0.8;
@@ -165,7 +258,7 @@ $(document).ready(function () {
                 roundedMarketValue = currentMarketValue.slice(0, -2);
               }
 
-              var scorerProfile = responseProfile[0].playerProfile;
+              var scorerProfile = responseProfile[0];
 
               for (let i = 0; i < responseGoals[0].length; i++) {
                 if (`${scorer}` === `${responseGoals[0][i].fullname}`) {
@@ -173,10 +266,10 @@ $(document).ready(function () {
                   var goalsMinusPens = responseGoals[0][i].goalsMinusPens;
                   goalsPer90 = responseGoals[0][i].goalsPer90;
                   goalsMinusPensPer90 = responseGoals[0][i].goalsMinusPensPer90;
-                  var goalsPerMillion = goals / currentMarketValue;
+                  var goalsPerMillion = goals / (currentMarketValue / 1000000);
                   gPerM = goalsPerMillion.toFixed(2);
                   var goalsMinusPensPerMillion =
-                    goalsMinusPens / currentMarketValue;
+                    goalsMinusPens / (currentMarketValue / 1000000);
                   _gPerM = goalsMinusPensPerMillion.toFixed(2);
                 }
               }
@@ -192,8 +285,8 @@ $(document).ready(function () {
                   goalsPer90,
                   goalsMinusPensPer90,
                   gPerM,
-                  _gPerM
-                )
+                  _gPerM,
+                ),
               );
 
               // $(playerSearch).val('');
@@ -204,7 +297,7 @@ $(document).ready(function () {
               } else if (errorResponse.status === 403) {
               } else {
               }
-            }
+            },
           );
         });
       };
@@ -217,11 +310,11 @@ $(document).ready(function () {
 
     var updateSelectScorerBox = function (scorers) {
       selectScorerBoxContent =
-        '<h6 class="pl-3 dropdown-header">Choose a scorer</h6>';
+        '<h6 class="dropdown-header">Choose a scorer</h6>';
 
       for (let i = 0; i < scorers.length; i++) {
         selectScorerBoxContent +=
-          '<a class="dropdown-item pl-3" href="#">' + scorers[i] + "</a>";
+          '<a class="dropdown-item" href="#">' + scorers[i] + "</a>";
       }
       selectScorerBox.html(selectScorerBoxContent);
       const selectScorerBoxLink = $("#select-scorer-box-2 > .dropdown-item");
@@ -266,52 +359,99 @@ $(document).ready(function () {
 
       // function for rendering club summary data with club crest main image in header pane, followed by tabinated nav with three data panels: Summary (static), StrikeRate (interactive) and StrikeValue (interactive)
       function clubSummary(
+        name,
+        abbr,
         logo,
         size,
         age,
         position,
         _value,
-        value,
-        goals,
-        gp100m,
-        gmpp100m
+        points,
+        games,
+        cppgp100m,
       ) {
-        return `<div class="col-12 statcard-img statcard-img-${goals.acronym.toLowerCase()} border-bottom-0 px-0"><img class="d-block mx-auto mt-4 mb-3" src="${
-          goals.crestURL
-        }" alt="${
-          goals.clubname
-        } club crest" height="auto" width="180"><div class="col-12 mb-4 px-0 border-top-0 statcard-img-name text-center"><h3 class="d-none d-sm-block">${
-          goals.clubname
-        }</h2></div></div><nav class="iconav mt-0 px-0 mb-0 col-12"><div class="iconav-slider row"><div class="col-12"><ul class="row nav nav-pills iconav-nav mx-auto" id="clubs-tab" role="tablist"><li class="nav-item px-0 col-4" role="presentation"><a class="nav-link nav-link-clubs active" id="scorers-clubs-tab" href="#scorers-clubs" title="Load club summary dashboard" role="tab" aria-controls="scorers-clubs" aria-selected="true" data-toggle="pill"><span class="icon iconav-icon icon-list"></span><small class="iconav-nav-label">Summary</small></a></li><li class="nav-item ml-0 px-0 col-4" role="presentation"><a class="nav-link nav-link-clubs" id="clubs-strikerate-tab" href="#clubs-strikerate" title="Load club StrikeRate dashboard" role="tab" aria-controls="clubs-strikerate" aria-selected="false" data-toggle="pill"><span class="icon iconav-icon icon-circular-graph"></span><small class="iconav-nav-label">StrikeRate</small></a></li><li class="nav-item ml-0 px-0 col-4" role="presentation"><a class="nav-link nav-link-clubs" id="clubs-strikevalue-tab" href="#clubs-strikevalue" title="Load club StrikeValue dashboard" role="tab" aria-controls="clubs-strikevalue" aria-selected="false" data-toggle="pill"><span class="icon iconav-icon icon-line-graph"></span><small class="iconav-nav-label">StrikeValue</small></a></li></ul></div></div></nav><div class="col-12 px-0 tab-content statcard-body-wrapper" id="clubs-tab-content"><div class="row statcard-body-row mx-0 tab-pane fade show active" id="scorers-clubs" role="tabpanel" aria-labelledby="scorers-clubs-tab"><div class="col-12 border-top-0 statcard-body py-md-3"><div class="row statcard-row statcard py-3 py-md-4 px-2"><div class="col-5 px-0 statcard-col text-center"><h4 class="statcard-stat statcard-number">${age.slice(
-          0,
-          -1
-        )}</h4><span class="statcard-desc pb-md-3 pb-lg-0">Average age</span></div><div class="col-2 statcard-col"></div><div class="col-5 px-0 statcard-col text-center"><h4 class="statcard-stat statcard-number">${position}</h4><span class="statcard-desc pb-md-3 pb-lg-0">League position</span></div></div><div class="row statcard-row statcard py-0 py-md-2 py-lg-3 px-2"><div class="col-4 statcard-col text-center"></div><div class="user-box col-4 py-3 py-md-2 px-0 statcard-col d-flex"><span class="icon icon-sports-club d-flex"></span></div><div class="col-4 statcard-col text-center"></div></div><div class="row statcard-row statcard px-2 py-3 py-md-4"><div class="col-5 px-0 statcard-col text-center"><h4 class="statcard-stat statcard-number">${
-          goals.goals
-        }</h4><span class="statcard-desc">Goals</span></div><div class="col-2 statcard-col"></div><div class="col-5 px-0 statcard-col text-center"><h4 class="statcard-stat statcard-number" id="statcard-value-stat">€${_value}m</h4><span class="statcard-desc">Average player value</span></div></div></div></div><div class="statcard-body-container tab-pane fade show" id="clubs-strikerate" role="tabpanel" aria-labelledby="clubs-strikerate-tab"><div class="row statcard-body-row mx-0"><button type="button" class='d-block px-md-4 py-md-2 mx-auto mt-3 mt-md-4 mb-2 mb-md-3 btn btn-sm btn-pill btn-warning' id="pens-toggle">Exclude pens</button><div class="col-12 border-top-0 statcard-body statcard-canvas px-4 pb-4 pt-1"><canvas id="myClubsChart"></canvas></div></div></div><div class="statcard-body-container tab-pane fade show" id="clubs-strikevalue" role="tabpanel" aria-labelledby="clubs-strikevalue-tab"><div class="row statcard-body-row mx-0"><button type="button" class='d-block px-md-4 py-md-2 mx-auto mt-3 mt-md-4 mb-2 mb-md-3 btn btn-sm btn-pill btn-secondary' id="penz-toggle">Exclude pens</button><div class="col-12 border-top-0 statcard-body statcard-canvas px-4 pb-4 pt-1"><canvas id="mySecondClubsChart"></canvas></div></div></div></div><script>var config = document.getElementById('myClubsChart').getContext('2d');var clubsChart = new Chart(config, {type: 'doughnut',data: {datasets: [{data: [${
-          (goals.goals / 38).toFixed(2)
-        }, 2.18 - ${
-          (goals.goals / 38).toFixed(2)
-        }],backgroundColor: ['#1bc98e', '#252830'],borderColor: ['#fff', '#252830'],borderAlign: 'inner'}]},options: {responsive:true, cutoutPercentage: 60, maintainAspectRatio: false,title: {display: true,position: 'bottom',fontSize: 20,fontStyle: 'normal',text: '${
-          (goals.goals / 38).toFixed(2)
-        } goals per game',fontColor: '#fff'}, legend: {display: false}, tooltips: {callbacks: {label: function(tooltipItem) {return tooltipItem.yLabel;}}}}});var _pensToggler = document.getElementById('pens-toggle');function resetClubStrikeRatePane() {_pensToggler.innerText = 'Exclude pens';_pensToggler.classList.add('btn-warning');_pensToggler.classList.remove('btn-success');clubsChart.config.data.datasets[0].data = [${
-          (goals.goals / 38).toFixed(2)
-        }, 2.18 - ${
-          (goals.goals / 38).toFixed(2)
-        }];clubsChart.config.data.datasets[0].backgroundColor = ['#1bc98e', '#252830'];clubsChart.config.options.title.text = '${
-          (goals.goals / 38).toFixed(2)
-        } goals per game';clubsChart.update();}let scorersClubsTabsArray = document.querySelectorAll(".nav-link-clubs");scorersClubsTabsArray.forEach(function(tab) {tab.addEventListener("click", resetClubStrikeRatePane);});_pensToggler.addEventListener('click', function() {this.classList.toggle('btn-warning');this.classList.toggle('btn-success');if(this.classList.contains('btn-success')) {this.innerText = 'Include pens';clubsChart.config.data.datasets[0].data = [${
-          (goals.goalsMinusPens / 38).toFixed(2)
-        }, 2.05 - ${
-          (goals.goalsMinusPens / 38).toFixed(2)
-        }];clubsChart.config.data.datasets[0].backgroundColor = ['#e4d836', '#252830'];clubsChart.config.options.title.text = '${
-          (goals.goalsMinusPens / 38).toFixed(2)
-        } goals per game';clubsChart.update();} else {this.innerText = 'Exclude pens';clubsChart.config.data.datasets[0].data = [${
-          (goals.goals / 38).toFixed(2)
-        }, 2.18 - ${
-          (goals.goals / 38).toFixed(2)
-        }];clubsChart.config.data.datasets[0].backgroundColor = ['#1bc98e', '#252830'];clubsChart.config.options.title.text = '${
-          (goals.goals / 38).toFixed(2)
-        } goals per game';clubsChart.update();};});var _config = document.getElementById('mySecondClubsChart').getContext('2d');var _clubsChart = new Chart(_config, {type: 'doughnut',data: {datasets: [{data: [${gp100m}, 28.78 - ${gp100m}],backgroundColor: ['#9f86ff', '#252830'],borderColor: ['#fff', '#252830'],borderAlign: 'inner'}]},options: {responsive:true, cutoutPercentage: 60, maintainAspectRatio: false, title: {display: true,position: 'bottom',fontSize: 20,fontStyle: 'normal',text: '${gp100m} goals per €100m',fontColor: '#fff'}, legend: {display: false}, tooltips: {callbacks: {label: function(tooltipItem) {return tooltipItem.yLabel;}}}}});var _penzToggler = document.getElementById('penz-toggle');function resetClubStrikeValuePane() {_penzToggler.innerText = 'Exclude pens';_penzToggler.classList.add('btn-secondary');_penzToggler.classList.remove('btn-info');_clubsChart.config.data.datasets[0].data = [${gp100m}, 28.78 - ${gp100m}];_clubsChart.config.data.datasets[0].backgroundColor = ['#9f86ff', '#252830'];_clubsChart.config.options.title.text = '${gp100m} goals per €100m';_clubsChart.update();}scorersClubsTabsArray.forEach(function(tab) {tab.addEventListener("click", resetClubStrikeValuePane);});_penzToggler.addEventListener('click', function() {this.classList.toggle('btn-secondary');this.classList.toggle('btn-info');if(this.classList.contains('btn-info')) {this.innerText = 'Include pens';_clubsChart.config.data.datasets[0].data = [${gmpp100m}, 26.93 - ${gmpp100m}];_clubsChart.config.data.datasets[0].backgroundColor = ['#f5f5f5', '#252830'];_clubsChart.config.options.title.text = '${gmpp100m} goals per €100m';_clubsChart.update();} else {this.innerText = 'Exclude pens';_clubsChart.config.data.datasets[0].data = [${gp100m}, 28.78 - ${gp100m}];_clubsChart.config.data.datasets[0].backgroundColor = ['#9f86ff', '#252830'];_clubsChart.config.options.title.text = '${gp100m} goals per €100m';_clubsChart.update();};});</script>`;
+        return `<div class="col-12 statcard-img statcard-img-${abbr.toLowerCase()} border-bottom-0 px-0">
+    <img class="d-block mx-auto mt-4 mb-3" src="${logo}" alt="${name} club crest" height="auto" width="180">
+    <div class="col-12 mb-4 px-0 border-top-0 statcard-img-name text-center">
+        <h3 class="d-none d-sm-block">${name}</h3>
+    </div>
+</div>
+<nav class="iconav mt-0 px-0 mb-0 col-12">
+    <div class="iconav-slider row">
+        <div class="col-12">
+            <ul class="row nav nav-pills iconav-nav mx-auto" id="clubs-tab" role="tablist">
+                <li class="nav-item px-0 col-4" role="presentation">
+                    <a class="nav-link nav-link-clubs active" id="scorers-clubs-tab" href="#scorers-clubs" title="Load club summary dashboard" role="tab" aria-controls="scorers-clubs" aria-selected="true" data-toggle="pill">
+                        <span class="icon iconav-icon icon-list"></span>
+                        <small class="iconav-nav-label">Summary</small>
+                    </a>
+                </li>
+                <li class="nav-item ml-0 px-0 col-4" role="presentation">
+                    <a class="nav-link nav-link-clubs" id="clubs-strikerate-tab" href="#clubs-strikerate" title="Load club StrikeRate dashboard" role="tab" aria-controls="clubs-strikerate" aria-selected="false" data-toggle="pill">
+                        <span class="icon iconav-icon icon-circular-graph"></span>
+                        <small class="iconav-nav-label">StrikeRate</small>
+                    </a>
+                </li>
+                <li class="nav-item ml-0 px-0 col-4" role="presentation">
+                    <a class="nav-link nav-link-clubs" id="clubs-strikevalue-tab" href="#clubs-strikevalue" title="Load club StrikeValue dashboard" role="tab" aria-controls="clubs-strikevalue" aria-selected="false" data-toggle="pill">
+                        <span class="icon iconav-icon icon-line-graph"></span>
+                        <small class="iconav-nav-label">StrikeValue</small>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<div class="col-12 px-0 tab-content statcard-body-wrapper" id="clubs-tab-content">
+    <div class="row statcard-body-row mx-0 tab-pane fade show active" id="scorers-clubs" role="tabpanel" aria-labelledby="scorers-clubs-tab">
+        <div class="col-12 border-top-0 statcard-body">
+            <div class="row statcard-row statcard py-3 py-md-4 px-2 px-md-3">
+                <div class="col-5 px-0 statcard-col text-center">
+                    <h4 class="statcard-stat statcard-number">${age}</h4>
+                    <span class="statcard-desc">Average player age</span>
+                </div>
+                <div class="col-2 statcard-col"></div>
+                <div class="col-5 px-0 statcard-col text-center">
+                    <h4 class="statcard-stat statcard-number">${position}</h4>
+                    <span class="statcard-desc">Premier League position</span>
+                </div>
+            </div>
+            <div class="row statcard-row statcard py-0 py-md-2 py-lg-3 px-2 px-md-3">
+                <div class="col-4 statcard-col text-center"></div>
+                <div class="user-box col-4 py-3 py-md-2 px-0 statcard-col d-flex">
+                    <span class="icon icon-sports-club d-flex"></span>
+                </div>
+                <div class="col-4 statcard-col text-center"></div>
+            </div>
+            <div class="row statcard-row statcard px-2 px-md-3 py-3 py-md-4">
+                <div class="col-5 px-0 statcard-col text-center">
+                    <h4 class="statcard-stat statcard-number">${points}</h4>
+                    <span class="statcard-desc">Premier League points</span>
+                </div>
+                <div class="col-2 statcard-col"></div>
+                <div class="col-5 px-0 statcard-col text-center">
+                    <h4 class="statcard-stat statcard-number" id="statcard-value-stat">€${_value}m</h4>
+                    <span class="statcard-desc">Average player value</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="statcard-body-container tab-pane fade show" id="clubs-strikerate" role="tabpanel" aria-labelledby="clubs-strikerate-tab">
+        <div class="row statcard-body-row mx-0">
+            <div class="col-12 border-top-0 statcard-body statcard-canvas px-4 pb-4 pt-1">
+                <canvas id="myClubsChart"></canvas>
+            </div>
+        </div>
+    </div>
+    <div class="statcard-body-container tab-pane fade show" id="clubs-strikevalue" role="tabpanel" aria-labelledby="clubs-strikevalue-tab">
+        <div class="row statcard-body-row mx-0">
+            <div class="col-12 border-top-0 statcard-body statcard-canvas px-4 pb-4 pt-1">
+                <canvas id="mySecondClubsChart"></canvas>
+            </div>
+        </div>
+    </div>
+</div>
+<script>var config = document.getElementById('myClubsChart').getContext('2d');var clubsChart = new Chart(config, {type: 'doughnut',data: {datasets: [{data: [${(points / games).toFixed(2)}, 3 - ${(points / games).toFixed(2)}],backgroundColor: ['#1bc98e', '#252830'],borderColor: ['#fff', '#252830'],borderAlign: 'inner'}]},options: {responsive:true, cutoutPercentage: 60, maintainAspectRatio: false,title: {display: true,position: 'bottom',fontSize: 20,fontStyle: 'normal',text: '${(points / games).toFixed(2)} points per game (PPG)',fontColor: '#fff'}, legend: {display: false}, tooltips: {callbacks: {label: function(tooltipItem) {return tooltipItem.yLabel;}}}}});var _config = document.getElementById('mySecondClubsChart').getContext('2d');var _config = document.getElementById('mySecondClubsChart').getContext('2d');var _clubsChart = new Chart(_config, {type: 'doughnut',data: {datasets: [{data: [${cppgp100m.toFixed(2)}, 1 - ${cppgp100m.toFixed(2)}],backgroundColor: ['#9f86ff', '#252830'],borderColor: ['#fff', '#252830'],borderAlign: 'inner'}]},options: {responsive:true, cutoutPercentage: 60, maintainAspectRatio: false, title: {display: true,position: 'bottom',fontSize: 20,fontStyle: 'normal',text: '${cppgp100m.toFixed(2)} PPG per €100m',fontColor: '#fff'}, legend: {display: false}, tooltips: {callbacks: {label: function(tooltipItem) {return tooltipItem.yLabel;}}}}});</script>`;
       }
 
       // Load custom spinner while data is being retrieved from club API endpoints
@@ -323,20 +463,21 @@ $(document).ready(function () {
           constructor() {
             this.async = true;
             this.crossDomain = true;
-            this.url = "https://transfermarket.p.rapidapi.com/";
+            this.url =
+              "https://transfermarkt9.p.rapidapi.com/api/transfermarkt/v1/";
             this.method = "GET";
             this.headers = {
               "x-rapidapi-key":
                 "750dd332b2msh2ea2cd6530f8ce8p182023jsn0aa726d7814f",
-              "x-rapidapi-host": "transfermarket.p.rapidapi.com",
+              "x-rapidapi-host": "transfermarkt9.p.rapidapi.com",
             };
           }
         }
         const getClubID = new clubSettings();
-        getClubID.url += `search?query=${clubName}`;
+        getClubID.url += `search/clubs?query=${clubName}`;
         $.ajax(getClubID).done(function (response) {
           var clubID;
-          if (response.count.clubs === 0) {
+          if (response.totalCount === 0) {
             // Hide pill buttons while page is loading scorer data
             $("#pills-tab").addClass("d-none");
             clubMatchList.innerHTML = renderSpinner();
@@ -352,153 +493,91 @@ $(document).ready(function () {
           }
 
           // Use this club ID variable in three further API calls
-          const get_ClubLogo = new clubSettings();
-          get_ClubLogo.url = `https://transfermarket.p.rapidapi.com/clubs/get-short-info?ids=${clubID}`;
-
           const getClubProfile = new clubSettings();
-          getClubProfile.url = `https://transfermarket.p.rapidapi.com/clubs/get-profile?id=${clubID}`;
+          getClubProfile.url += `club/details?club_id=${clubID}`;
 
           const getClubPosition = new clubSettings();
-          getClubPosition.url = `https://transfermarket.p.rapidapi.com/competitions/get-table?id=GB1&seasonID=2020`;
+          getClubPosition.url += `competition/table?competition_id=GB1&type=total&season=2026`;
 
-          const getSquadValue = new clubSettings();
-          getSquadValue.url = `https://transfermarket.p.rapidapi.com/clubs/get-squad?id=${clubID}`;
+          const getClubPositionFromLeagueTable = (tablesData) =>
+            tablesData[0].clubs.map((club) => club.clubId).indexOf(clubID) + 1;
+          const getClubPositionSuffix = (position) =>
+            position === 1
+              ? "st"
+              : position === 2
+                ? "nd"
+                : position === 3
+                  ? "rd"
+                  : "th";
+          const getClubPointsFromLeagueTable = (tablesData) => {
+            const club = tablesData[0].clubs.find(
+              (club) => club.clubId === clubID,
+            );
+            const clubPointsThisSeason = club.game.points;
+            return clubPointsThisSeason;
+          };
+
+          const getClubGamesPlayedFromLeagueTable = (tablesData) => {
+            const club = tablesData[0].clubs.find(
+              (club) => club.clubId === clubID,
+            );
+            const clubGamesPlayedThisSeason = club.game.totalCount;
+            return clubGamesPlayedThisSeason;
+          };
 
           // Show custom spinner while page is loading club data
           $(clubMatchList).html(renderSpinner());
 
           // Also make a further call to locally-stored .json file
-          $.when(
-            $.ajax(get_ClubLogo),
-            $.ajax(getClubProfile),
-            $.ajax(getClubPosition),
-            $.ajax(getSquadValue),
-            $.ajax("assets/data/clubdata.json")
-          ).then(
+          $.when($.ajax(getClubProfile), $.ajax(getClubPosition)).then(
             // function to handle responses from API calls
-            function (
-              responseLogo,
-              responseClubProfile,
-              responseClubPosition,
-              responseSquadValue,
-              responseClubGoals
-            ) {
-              var clubGoals, clubPosition;
-              var clubLogo = responseLogo[0].clubs[0].image;
+            function (responseClubProfile, responseClubPosition) {
+              var clubPoints, clubPosition;
 
-              var squadSize = responseClubProfile[0].mainFacts.squadSize;
+              var clubName = responseClubProfile[0].name;
+              var clubAbbr = responseClubProfile[0].baseDetails.abbreviation;
+              var clubLogo = responseClubProfile[0].crestUrl;
 
-              var avgAge = responseClubProfile[0].mainFacts.avgAge;
+              var squadSize = responseClubProfile[0].squadDetails.squadSize;
 
-              var leagueTable = responseClubPosition[0].table;
+              var avgAge =
+                responseClubProfile[0].squadDetails.averageAgeDisplay;
 
-              for (let i = 0; i < leagueTable.length; i++) {
-                if (
-                  `${clubAPI}` ===
-                  `${leagueTable[i].clubName.split(" ").join("")}`
-                ) {
-                  clubPosition = i + 1;
-                  if (clubPosition === 1) {
-                    clubPosition += "st";
-                  } else if (clubPosition === 2) {
-                    clubPosition += "nd";
-                  } else if (clubPosition === 3) {
-                    clubPosition += "rd";
-                  } else if (
-                    clubPosition === 4 ||
-                    5 ||
-                    6 ||
-                    7 ||
-                    8 ||
-                    9 ||
-                    10 ||
-                    11 ||
-                    12 ||
-                    13 ||
-                    14 ||
-                    15 ||
-                    16 ||
-                    17 ||
-                    18 ||
-                    19 ||
-                    20
-                  ) {
-                    clubPosition += "th";
-                  }
-                }
-              }
+              var leagueTables = responseClubPosition[0].tables;
 
-              var squad = responseSquadValue[0].squad;
+              clubPosition = getClubPositionFromLeagueTable(leagueTables);
+              clubPosition += getClubPositionSuffix(clubPosition);
 
-              // code block adapted from https://stackoverflow.com/questions/24806772/how-to-skip-over-an-element-in-map
-              var values = squad
-                .filter(function (squadMember) {
-                  if (squadMember.marketValue.value === null) {
-                    return false; // skip
-                  }
-                  return true;
-                })
-                .map(getNumericalValues);
-
-              function getNumericalValues(_squad) {
-                return parseInt(_squad.marketValue.value, 10);
-              }
-
-              var squadValue = values.reduce((a, b) => a + b, 0);
-
-              squadValue = (squadValue - (squadValue % 100000)) / 100000;
-
-              function insertDecimal(num) {
-                return Number((num / 10).toFixed(1));
-              }
-
-              squadValue = insertDecimal(squadValue);
-
-              var avgValue = squadValue / squadSize;
-              var _avgValue = avgValue.toFixed(1);
-
-              var roundedSquadValue = `${Math.round(squadValue)}`;
-              var _roundedSquadValue;
-
-              function insertBillionDecimal(num) {
-                return Number((num / 1000).toFixed(2));
-              }
-              if (roundedSquadValue.length > 3) {
-                _roundedSquadValue =
-                  insertBillionDecimal(roundedSquadValue) + "bn";
-              } else {
-                _roundedSquadValue = roundedSquadValue + "m";
-              }
-
-              for (let i = 0; i < responseClubGoals[0].length; i++) {
-                if (`${club}` === `${responseClubGoals[0][i].clubname}`) {
-                  clubGoals = responseClubGoals[0][i];
-                }
-              }
-
-              var goalsPer1m = clubGoals.goals / squadValue;
-              var goalsPer100m = goalsPer1m * 100;
-              var _goalsPer100m = goalsPer100m.toFixed(2);
-
-              var goalsMinusPensPer1m = clubGoals.goalsMinusPens / squadValue;
-              var goalsMinusPensPer100m = goalsMinusPensPer1m * 100;
-              var _goalsMinusPensPer100m = goalsMinusPensPer100m.toFixed(2);
+              clubPoints = getClubPointsFromLeagueTable(leagueTables);
+              clubGamesPlayed = getClubGamesPlayedFromLeagueTable(leagueTables);
+              const averagePlayerValue =
+                responseClubProfile[0].squadDetails.averageMarketValue.compact.content.slice(
+                  0,
+                  -1,
+                );
+              const squadValue =
+                responseClubProfile[0].squadDetails.currentMarketValue.value;
+              const clubPointsPerGamePer100m =
+                clubPoints /
+                clubGamesPlayed.toFixed(2) /
+                (squadValue / 100000000);
 
               // Unhide pill buttons once club data has been loaded
               $("#pills-tab").removeClass("d-none");
 
               $(clubMatchList).html(
                 clubSummary(
+                  clubName,
+                  clubAbbr,
                   clubLogo,
                   squadSize,
                   avgAge,
                   clubPosition,
-                  _avgValue,
-                  _roundedSquadValue,
-                  clubGoals,
-                  _goalsPer100m,
-                  _goalsMinusPensPer100m
-                )
+                  averagePlayerValue,
+                  clubPoints,
+                  clubGamesPlayed,
+                  clubPointsPerGamePer100m,
+                ),
               );
             },
             // function to handle any errors arising from API calls
@@ -507,7 +586,7 @@ $(document).ready(function () {
               } else if (errorResponse.status === 403) {
               } else {
               }
-            }
+            },
           );
         });
       };

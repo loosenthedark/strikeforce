@@ -108,7 +108,7 @@ $(document).ready(function() {
             var i, tr, resort;
             for (i = 0; i < data.length; i++) {
                 tr = "<tr>";
-                tr += "<td class='pl-1'>" + data[i].strikeRank + '</td><td class="pr-2">' + data[i].fullname + `</td><td class='pl-2 pr-2 crest-pane ${data[i].club.replace(/ /g, '-').replace('&', 'and').toLowerCase()}-crest-pane'></td><td class='pl-1 text-center pr-3'>` + data[i].goals + '</td><td class="pl-2 text-center pr-3">' + data[i].pens + '</td><td class="text-center pl-1 pr-3">' + data[i].goalsMinusPens + '</td></tr>';
+                tr += "<td class='pl-1'>" + data[i].strikeRank + '</td><td class="pr-2">' + data[i].fullname + `</td><td class='pl-2 pr-2 crest-pane ${data[i].club.replace(/ /g, '-').replace('&', 'and').toLowerCase()}-crest-pane'></td><td class='pl-1 text-center pr-3 vertical-align-center'>` + data[i].goals + '</td><td class="vertical-align-center pl-2 text-center pr-3">' + data[i].pens + '</td><td class="vertical-align-center text-center pl-1 pr-3">' + data[i].goalsMinusPens + '</td></tr>';
                 leaderboardBody.innerHTML += tr;
 
                 resort = true;
@@ -116,7 +116,7 @@ $(document).ready(function() {
             }
             for (i = 0; i < data.length; i++) {
                 tr = "<tr>";
-                tr += "<td class='pl-1'>" + data[i].strikeRank + '</td><td class="pr-2">' + data[i].fullname + `</td><td class='pl-2 pr-2 crest-pane ${data[i].club.replace(/ /g, '-').replace('&', 'and').toLowerCase()}-crest-pane'></td><td class='pl-1 text-center pr-3'>` + data[i].goals + '</td><td class="pl-2 text-center pr-3 table-border-left table-backdrop-contrast">' + data[i].goalsPer90 + '</td><td class="text-center pl-1 pr-3 table-backdrop-contrast">' + data[i].goalsMinusPensPer90 + '</td></tr>';
+                tr += "<td class='pl-1'>" + data[i].strikeRank + '</td><td class="pr-2">' + data[i].fullname + `</td><td class='pl-2 pr-2 crest-pane ${data[i].club.replace(/ /g, '-').replace('&', 'and').toLowerCase()}-crest-pane'></td><td class='pl-1 text-center pr-3 vertical-align-center'>` + data[i].goals + '</td><td class="vertical-align-center pl-2 text-center pr-3 table-border-left table-backdrop-contrast">' + data[i].goalsPer90 + '</td><td class="vertical-align-center text-center pl-1 pr-3 table-backdrop-contrast">' + data[i].goalsMinusPensPer90 + '</td></tr>';
                 leaderboardBodyStrikeRate.innerHTML += tr;
 
                 resort = true;
@@ -124,11 +124,11 @@ $(document).ready(function() {
             }
             for (i = 0; i < data.length; i++) {
                 tr = "<tr>";
-                tr += "<td class='pl-1'>" + data[i].strikeRank + '</td><td class="pr-2">' + data[i].fullname + `</td><td class='pl-2 pr-2 crest-pane ${data[i].club.replace(/ /g, '-').replace('&', 'and').toLowerCase()}-crest-pane'></td><td class='pl-1 text-center pr-3'>` + data[i].goals + '</td><td class="pl-2 text-center pr-3 table-border-left table-backdrop-contrast"></td><td class="text-center pl-1 pr-3 table-backdrop-contrast"></td></tr>';
+                tr += "<td class='pl-1'>" + data[i].strikeRank + '</td><td class="pr-2">' + data[i].fullname + `</td><td class='pl-2 pr-2 crest-pane ${data[i].club.replace(/ /g, '-').replace('&', 'and').toLowerCase()}-crest-pane'></td><td class='pl-1 text-center pr-3 vertical-align-center'>` + data[i].goals + '</td><td class="vertical-align-center pl-2 text-center pr-3 table-border-left table-backdrop-contrast"></td><td class="vertical-align-center text-center pl-1 pr-3 table-backdrop-contrast"></td></tr>';
                 leaderboardBodyStrikeValue.innerHTML += tr;
 
                 resort = true;
-                $("#my-second-table").trigger('update', [resort]);
+                $("#my-third-table").trigger('update', [resort]);
             }
         });
         $("#my-table, #my-second-table, #my-third-table").tablesorter({
@@ -178,7 +178,7 @@ $(document).ready(function() {
         var i, tr, resort;
         for (i = 0; i < data.length; i++) {
             tr = "<tr>";
-            tr += "<td class='pl-1'>" + data[i].strikeRank + '</td><td class="pr-2">' + data[i].fullname + `</td><td class='pl-2 pr-2 crest-pane ${data[i].club.replace(/ /g, '-').replace('&', 'and').toLowerCase()}-crest-pane'></td><td class='pl-1 text-center pr-3'>` + data[i].goals + '</td><td class="pl-2 text-center pr-3">' + data[i].pens + '</td><td class="text-center pl-1 pr-3">' + data[i].goalsMinusPens + '</td></tr>';
+            tr += "<td class='pl-1'>" + data[i].strikeRank + '</td><td class="pr-2">' + data[i].fullname + `</td><td class='pl-2 pr-2 crest-pane ${data[i].club.replace(/ /g, '-').replace('&', 'and').toLowerCase()}-crest-pane'></td><td class='pl-1 text-center pr-3 vertical-align-center'>` + data[i].goals + '</td><td class="vertical-align-center pl-2 text-center pr-3">' + data[i].pens + '</td><td class="vertical-align-center text-center pl-1 pr-3">' + data[i].goalsMinusPens + '</td></tr>';
             leaderboardBody.innerHTML += tr;
 
             resort = true;
@@ -187,7 +187,7 @@ $(document).ready(function() {
 
         for (i = 0; i < data.length; i++) {
             tr = "<tr>";
-            tr += "<td class='pl-1'>" + data[i].strikeRank + '</td><td class="pr-2">' + data[i].fullname + `</td><td class='pl-2 pr-2 crest-pane ${data[i].club.replace(/ /g, '-').replace('&', 'and').toLowerCase()}-crest-pane'></td><td class='pl-1 text-center pr-3'>` + data[i].goals + '</td><td class="pl-2 text-center pr-3 table-border-left table-backdrop-contrast">' + data[i].goalsPer90 + '</td><td class="text-center pl-1 pr-3 table-backdrop-contrast">' + data[i].goalsMinusPensPer90 + '</td></tr>';
+            tr += "<td class='pl-1'>" + data[i].strikeRank + '</td><td class="pr-2">' + data[i].fullname + `</td><td class='pl-2 pr-2 crest-pane ${data[i].club.replace(/ /g, '-').replace('&', 'and').toLowerCase()}-crest-pane'></td><td class='pl-1 text-center pr-3 vertical-align-center'>` + data[i].goals + '</td><td class="vertical-align-center pl-2 text-center pr-3 table-border-left table-backdrop-contrast">' + data[i].goalsPer90 + '</td><td class="vertical-align-center text-center pl-1 pr-3 table-backdrop-contrast">' + data[i].goalsMinusPensPer90 + '</td></tr>';
             leaderboardBodyStrikeRate.innerHTML += tr;
 
             resort = true;
@@ -201,7 +201,7 @@ $(document).ready(function() {
             var valueGoalsMinusPensRounded = valueGoalsMinusPens.toFixed(2);
 
             tr = "<tr>";
-            tr += "<td class='pl-1'>" + data[i].strikeRank + '</td><td class="pr-2">' + data[i].fullname + `</td><td class='pl-2 pr-2 crest-pane ${data[i].club.replace(/ /g, '-').replace('&', 'and').toLowerCase()}-crest-pane'></td><td class='pl-1 text-center pr-3'>` + data[i].goals + '</td><td class="pl-2 text-center pr-3 table-border-left table-backdrop-contrast">' + valueGoalsRounded + '</td><td class="text-center pl-1 pr-3 table-backdrop-contrast">' + valueGoalsMinusPensRounded + '</td></tr>';
+            tr += "<td class='pl-1'>" + data[i].strikeRank + '</td><td class="pr-2">' + data[i].fullname + `</td><td class='pl-2 pr-2 crest-pane ${data[i].club.replace(/ /g, '-').replace('&', 'and').toLowerCase()}-crest-pane'></td><td class='pl-1 text-center pr-3 vertical-align-center'>` + data[i].goals + '</td><td class="vertical-align-center pl-2 text-center pr-3 table-border-left table-backdrop-contrast">' + valueGoalsRounded + '</td><td class="vertical-align-center text-center pl-1 pr-3 table-backdrop-contrast">' + valueGoalsMinusPensRounded + '</td></tr>';
 
             leaderboardBodyStrikeValue.innerHTML += tr;
             resort = true;
@@ -211,13 +211,31 @@ $(document).ready(function() {
         // JS function and event listener to detect when custom switch gets pressed
 
         function confirmCheck() {
+            class clubSettings {
+            constructor() {
+                this.async = true;
+                this.crossDomain = true;
+                this.url =
+                "https://transfermarkt9.p.rapidapi.com/api/transfermarkt/v1/";
+                this.method = "GET";
+                this.headers = {
+                "x-rapidapi-key":
+                    "750dd332b2msh2ea2cd6530f8ce8p182023jsn0aa726d7814f",
+                "x-rapidapi-host": "transfermarkt9.p.rapidapi.com",
+                };
+            }
+            }
+
+            const getClubProfile = new clubSettings();
+            getClubProfile.url += `club/details?club_id=399`;
+
             if (this.checked) {
                 $.get("assets/data/clubdata.json", function(clubdata) {
                     var i, tr, resort;
                     leaderboardBody.innerHTML = '';
                     for (i = 0; i < clubdata.length; i++) {
                         tr = "<tr>";
-                        tr += "<td class='pl-1'>" + clubdata[i].clubStrikeRank + "</td><td class='pr-2'>" + clubdata[i].clubname + `</td><td class='pl-2 pr-2 crest-pane ${clubdata[i].clubname.replace(/ /g, '-').replace('&', 'and').toLowerCase()}-crest-pane'></td><td class='pl-1 text-center pr-3'>` + clubdata[i].goals + '</td><td class="pl-2 text-center pr-3">' + clubdata[i].pens + '</td><td class="text-center pl-1 pr-3">' + clubdata[i].goalsMinusPens + '</td></tr>';
+                        tr += "<td class='pl-1'>" + clubdata[i].clubStrikeRank + "</td><td class='pr-2'>" + clubdata[i].clubname + `</td><td class='pl-2 pr-2 crest-pane ${clubdata[i].clubname.replace(/ /g, '-').replace('&', 'and').toLowerCase()}-crest-pane'></td><td class='pl-1 text-center pr-3 vertical-align-center'>` + clubdata[i].points + '</td><td class="vertical-align-center pl-2 text-center pr-3">' + clubdata[i].pointsPerGame + '</td><td class="vertical-align-center text-center pl-1 pr-3">' + clubdata[i].pointsPerGamePer100m + '</td></tr>';
                         leaderboardBody.innerHTML += tr;
 
                         resort = true;
@@ -238,7 +256,7 @@ $(document).ready(function() {
                     leaderboardBodyStrikeRate.innerHTML = '';
                     for (i = 0; i < clubdata.length; i++) {
                         tr = "<tr>";
-                        tr += "<td class='pl-1'>" + clubdata[i].clubStrikeRank + "</td><td class='pr-2'>" + clubdata[i].clubname + `</td><td class='pl-2 pr-2 crest-pane ${clubdata[i].clubname.replace(/ /g, '-').replace('&', 'and').toLowerCase()}-crest-pane'></td><td class='pl-1 text-center pr-3'>` + clubdata[i].goals + '</td><td class="pl-2 text-center pr-3 table-border-left table-backdrop-contrast">' + clubdata[i].goalsPer90 + '</td><td class="text-center pl-1 pr-3 table-backdrop-contrast">' + clubdata[i].goalsMinusPensPer90 + '</td></tr>';
+                        tr += "<td class='pl-1'>" + clubdata[i].clubStrikeRank + "</td><td class='pr-2'>" + clubdata[i].clubname + `</td><td class='pl-2 pr-2 crest-pane ${clubdata[i].clubname.replace(/ /g, '-').replace('&', 'and').toLowerCase()}-crest-pane'></td><td class='pl-1 text-center pr-3 vertical-align-center'>` + clubdata[i].points + '</td><td class="vertical-align-center pl-2 text-center pr-3 table-border-left table-backdrop-contrast">' + clubdata[i].goalsPer90 + '</td><td class="vertical-align-center text-center pl-1 pr-3 table-backdrop-contrast">' + clubdata[i].goalsMinusPensPer90 + '</td></tr>';
                         leaderboardBodyStrikeRate.innerHTML += tr;
 
                         resort = true;
@@ -263,7 +281,7 @@ $(document).ready(function() {
 
                         $('#perPane').text('Per €100m');
                         tr = "<tr>";
-                        tr += "<td class='pl-1'>" + clubdata[i].clubStrikeRank + "</td><td class='pr-2'>" + clubdata[i].clubname + `</td><td class='pl-2 pr-2 crest-pane ${clubdata[i].clubname.replace(/ /g, '-').replace('&', 'and').toLowerCase()}-crest-pane'></td><td class='pl-1 text-center pr-3'>` + clubdata[i].goals + '</td><td class="pl-2 text-center pr-3 table-border-left table-backdrop-contrast">' + valueGoalsClubRounded + '</td><td class="text-center pl-1 pr-3 table-backdrop-contrast">' + valueGoalsMinusPensClubRounded + '</td></tr>';
+                        tr += "<td class='pl-1'>" + clubdata[i].clubStrikeRank + "</td><td class='pr-2'>" + clubdata[i].clubname + `</td><td class='pl-2 pr-2 crest-pane ${clubdata[i].clubname.replace(/ /g, '-').replace('&', 'and').toLowerCase()}-crest-pane'></td><td class='pl-1 text-center pr-3 vertical-align-center'>` + clubdata[i].points + '</td><td class="vertical-align-center pl-2 text-center pr-3 table-border-left table-backdrop-contrast">' + valueGoalsClubRounded + '</td><td class="vertical-align-center text-center pl-1 pr-3 table-backdrop-contrast">' + valueGoalsMinusPensClubRounded + '</td></tr>';
                         leaderboardBodyStrikeValue.innerHTML += tr;
 
                         resort = true;
@@ -283,6 +301,10 @@ $(document).ready(function() {
                     $('.sorter-last-name').removeClass('sorter-last-name');
                     $('.column-name').addClass('sorter-text');
                 });
+                $.ajax(getClubProfile).done(foo => console.log(foo));
+                $('.column-goals-or-points').html('Points <span class="d-none d-md-inline"><br>total</span>');
+                $('.column-pens-or-ppg').html('<span class="d-md-none">PPG</span><span class="d-none d-md-inline">Points per<br> game</span>');
+                $('.column-goals-minus-pens-or-ppg-per-100m').html('<span class="d-md-none">PPG</span><span class="d-none d-md-inline">Points per</span><br class="d-xl-none"> game per<br class="d-xl-none"> €100m');
             } else {
                 location.reload();
                 $('.column-name').addClass('sorter-last-name');

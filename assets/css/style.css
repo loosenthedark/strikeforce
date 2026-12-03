@@ -336,15 +336,19 @@ button {
 
 .statcard-arsenal {
     color: #fff;
-    background-color: #FF0100;
+    background-color: #EF0107;
+}
+
+.statcard-desc.statcard-desc-arsenal {
+    color: #9C824A;
 }
 
 .btn-strike-rate-arsenal {
-    border: 5px solid #ff0100;
+    border: 5px solid #EF0107;
 }
 
 .btn-strike-rate-arsenal {
-    color: #ff0100;
+    color: #EF0107;
 }
 
 .statcard-crest {
@@ -358,6 +362,7 @@ button {
 
 .btn-strike-rate-club {
     width: 100%;
+    align-self: stretch;
 }
 
 .btn-strike-rate-club:hover,
@@ -392,7 +397,7 @@ button {
 }
 
 .statcard-secondary-arsenal {
-    background-color: #ff0100;
+    background-color: #EF0107;
     border: 2px solid transparent;
 }
 
@@ -401,7 +406,7 @@ button {
 }
 
 .statcard-crest-arsenal {
-    background-color: #ff0100;
+    background-color: #EF0107;
     color: #fff;
 }
 
@@ -411,7 +416,7 @@ button {
 
 .btn-strike-rate-arsenal:hover,
 .btn-strike-rate-arsenal:focus {
-    background-color: #9D8349;
+    background-color: #9C824A;
     border: 2px solid transparent;
 }
 
@@ -425,33 +430,37 @@ button {
 }
 
 .btn-strike-rate-club-arsenal {
-    color: #ff0100;
+    color: #EF0107;
 }
 
 .btn-strike-rate-club-arsenal:hover,
 .btn-strike-rate-club-arsenal:focus {
-    background-color: #9D8349;
+    background-color: #9C824A;
     color: #fff;
 }
 
 .statcard-crest-astonvilla,
 .statcard-astonvilla {
-    color: #A5CCFF;
-    background-color: #85001B;
+    color: #95BFE5;
+    background-color: #670E36;
+}
+
+.statcard-desc.statcard-desc-astonvilla {
+    color: #FFE600;
 }
 
 .btn-strike-rate-astonvilla {
-    color: #85001B;
-    border: 5px solid #85001B;
+    color: #670E36;
+    border: 5px solid #670E36;
 }
 
 .statcard-secondary-astonvilla {
-    background-color: #85001B;
+    background-color: #670E36;
     border: 2px solid transparent;
 }
 
 .btn-strike-rate-astonvilla {
-    background-color: #A5CCFF;
+    background-color: #95BFE5;
 }
 
 .btn-strike-rate-astonvilla {
@@ -460,9 +469,9 @@ button {
 
 .btn-strike-rate-astonvilla:hover,
 .btn-strike-rate-astonvilla:focus {
-    color: #FFE600;
-    border-color: #FFE600;
-    background-color: #A5CCFF;
+    color: #95BFE5;
+    border-color: #670E36;
+    background-color: #FFE600;
 }
 
 .btn-strike-rate-astonvilla:focus {
@@ -470,31 +479,35 @@ button {
 }
 
 .statcard-line-chart-astonvilla {
-    background-color: #A5CCFF;
+    background-color: #95BFE5;
 }
 
 .btn-strike-rate-club-astonvilla {
-    color: #85001b;
+    color: #670E36;
 }
 
 .btn-strike-rate-club-astonvilla:hover,
 .btn-strike-rate-club-astonvilla:focus {
     background-color: #ffe600;
-    color: #a5ccff;
+    color: #95BFE5;
 }
 
 .statcard-brightonandhovealbion {
     color: #fff;
-    background-color: #0244A8;
+    background-color: #0054A6;
+}
+
+.statcard-desc.statcard-desc-brightonandhovealbion {
+    color: #F2AC02;
 }
 
 .btn-strike-rate-brightonandhovealbion {
-    color: #0244A8;
-    border: 5px solid#0244A8;
+    color: #0054A6;
+    border: 5px solid#0054A6;
 }
 
 .statcard-secondary-brightonandhovealbion {
-    background-color: #0244A8;
+    background-color: #0054A6;
     border: 2px solid transparent;
 }
 
@@ -508,9 +521,9 @@ button {
 
 .btn-strike-rate-brightonandhovealbion:hover,
 .btn-strike-rate-brightonandhovealbion:focus {
-    background-color: #fff;
-    border-color: #F2AC02;
-    color: #F2AC02;
+    background-color: #F2AC02;
+    border-color: #0054A6;
+    color: #FFF;
 }
 
 .btn-strike-rate-brightonandhovealbion:focus {
@@ -518,7 +531,7 @@ button {
 }
 
 .statcard-crest-brightonandhovealbion {
-    background-color: #0244A8;
+    background-color: #0054A6;
     border: 5px solid transparent;
 }
 
@@ -527,7 +540,7 @@ button {
 }
 
 .btn-strike-rate-club-brightonandhovealbion {
-    color: #0244A8;
+    color: #0054A6;
 }
 
 .btn-strike-rate-club-brightonandhovealbion:hover,
@@ -536,68 +549,23 @@ button {
     color: #fff;
 }
 
-.statcard-burnley,
-.statcard-crest-burnley {
-    color: #81C0FE;
-    background-color: #81001A;
-}
-
-.btn-strike-rate-burnley {
-    color: #81001A;
-    border: 5px solid #81001A;
-}
-
-.statcard-secondary-burnley {
-    background-color: #81001A;
-    border: 2px solid transparent;
-}
-
-.btn-strike-rate-burnley {
-    background-color: #81C0FE;
-}
-
-.btn-strike-rate-burnley {
-    border-width: 2px;
-}
-
-.btn-strike-rate-burnley:hover,
-.btn-strike-rate-burnley:focus {
-    color: #FFF306;
-    background-color: #81C0FE;
-    border-color: #FFF306;
-}
-
-.btn-strike-rate-burnley:focus {
-    box-shadow: 0 0 0 2px #fff306;
-}
-
-.statcard-line-chart-burnley {
-    background-color: #81C0FE;
-}
-
-.btn-strike-rate-club-burnley {
-    color: #81001A;
-}
-
-.btn-strike-rate-club-burnley:hover,
-.btn-strike-rate-club-burnley:focus {
-    background-color: #fff306;
-    color: #81c0fe;
-}
-
 .statcard-chelsea {
     color: #fff;
-    background-color: #0000FB;
+    background-color: #004793;
+}
+
+.statcard-desc.statcard-desc-chelsea {
+    color: #dba111;
 }
 
 .btn-strike-rate-chelsea {
-    color: #0000FB;
-    border: 5px solid #0000FB;
+    color: #004793;
+    border: 5px solid #004793;
 }
 
 .statcard-crest-chelsea,
 .statcard-secondary-chelsea {
-    background-color: #0000FB;
+    background-color: #004793;
     border: 2px solid transparent;
 }
 
@@ -611,9 +579,9 @@ button {
 
 .btn-strike-rate-chelsea:hover,
 .btn-strike-rate-chelsea:focus {
-    color: #DBA111;
-    background-color: #fff;
-    border-color: #DBA111;
+    color: #FFF;
+    background-color: #DBA111;
+    border-color: #004793;
 }
 
 .btn-strike-rate-chelsea:focus {
@@ -625,7 +593,7 @@ button {
 }
 
 .btn-strike-rate-club-chelsea {
-    color: #0000fb;
+    color: #004793;
 }
 
 .btn-strike-rate-club-chelsea:hover,
@@ -635,27 +603,27 @@ button {
 }
 
 .statcard-crystalpalace {
-    color: #FF0100;
-    background-color: #0000FF;
+    color: #C4122E;
+    background-color: #1B458F;
 }
 
 .statcard-desc.statcard-desc-crystalpalace {
-    color: rgba(255, 255, 255, 1);
+    color: #A7A5A6;
 }
 
 .btn-strike-rate-crystalpalace {
-    color: #0000FF;
-    border: 5px solid #0000FF;
+    color: #1B458F;
+    border: 5px solid #1B458F;
 }
 
 .statcard-secondary-crystalpalace,
 .statcard-crest-crystalpalace {
-    background-color: #0000FF;
+    background-color: #1B458F;
     border: 2px solid transparent;
 }
 
 .btn-strike-rate-crystalpalace {
-    background-color: #ff0100;
+    background-color: #C4122E;
 }
 
 .btn-strike-rate-crystalpalace {
@@ -664,9 +632,9 @@ button {
 
 .btn-strike-rate-crystalpalace:hover,
 .btn-strike-rate-crystalpalace:focus {
-    color: #00f;
-    background-color: #ff0100;
-    border-color: #FFF;
+    color: #C4122E;
+    background-color: #FFF;
+    border-color: #1B458F;
 }
 
 .btn-strike-rate-crystalpalace:focus {
@@ -674,32 +642,36 @@ button {
 }
 
 .statcard-line-chart-crystalpalace {
-    background-color: #ff0100;
+    background-color: #C4122E;
 }
 
 .btn-strike-rate-club-crystalpalace {
-    color: #00f;
+    color: #1B458F;
 }
 
 .btn-strike-rate-club-crystalpalace:hover,
 .btn-strike-rate-club-crystalpalace:focus {
     background-color: #fff;
-    color: #ff0100;
+    color: #C4122E;
 }
 
 .statcard-everton {
     color: #fFF;
-    background-color: #0000FF;
+    background-color: #0052CC;
+}
+
+.statcard-desc.statcard-desc-everton {
+    color: #FFD900;
 }
 
 .btn-strike-rate-everton {
-    color: #0000FF;
-    border: 5px solid #0000FF;
+    color: #0052CC;
+    border: 5px solid #0052CC;
 }
 
 .statcard-crest-everton,
 .statcard-secondary-everton {
-    background-color: #0000FF;
+    background-color: #0052CC;
     border: 2px solid transparent;
 }
 
@@ -713,13 +685,13 @@ button {
 
 .btn-strike-rate-everton:hover,
 .btn-strike-rate-everton:focus {
-    color: #F7CE06;
-    background-color: #fff;
-    border-color: #F7CE06;
+    color: #FFF;
+    background-color: #FFD900;
+    border-color: #0052CC;
 }
 
 .btn-strike-rate-everton:focus {
-    box-shadow: 0 0 0 2px #f7ce06;
+    box-shadow: 0 0 0 2px #FFD900;
 }
 
 .statcard-line-chart-everton {
@@ -727,23 +699,22 @@ button {
 }
 
 .btn-strike-rate-club-everton {
-    color: #00f;
+    color: #0052CC;
 }
 
 .btn-strike-rate-club-everton:hover,
 .btn-strike-rate-club-everton:focus {
-    background-color: #f7ce06;
+    background-color: #FFD900;
     color: #fff;
 }
 
 .statcard-fulham {
-    color: #0C0D0F;
-    background-color: #E7E9EE;
+    color: #000;
+    background-color: #fff;
 }
 
 .statcard-desc.statcard-desc-fulham {
-    color: #CD0000;
-    font-weight: 500;
+    color: #CC0000;
 }
 
 .statcard-crest-fulham {
@@ -752,55 +723,55 @@ button {
 
 .statcard-secondary-fulham,
 .statcard-crest-fulham {
-    background-color: #E7E9EE;
+    background-color: #fff;
 }
 
 .btn-strike-rate-fulham,
 .statcard-secondary-fulham {
-    border: 2px solid transparent;
+    border: 2px solid #fff;
 }
 
 .btn-strike-rate-fulham {
-    background-color: #0c0d0f;
-    color: #E7E9EE;
+    background-color: #000;
+    color: #fff;
 }
 
 .btn-strike-rate-fulham:hover,
 .btn-strike-rate-fulham:focus {
-    background-color: #cd0000;
-    border-color: #0c0d0f;
+    background-color: #CC0000;
+    border-color: #fff;
 }
 
 .btn-strike-rate-fulham:focus {
-    box-shadow: 0 0 0 2px #0c0d0f;
+    box-shadow: 0 0 0 2px #000;
 }
 
 .btn-strike-rate-fulham .icon-bar-graph {
-    color: #cd0000;
+    color: #CC0000;
 }
 
 .btn-strike-rate-fulham:hover .icon-bar-graph,
 .btn-strike-rate-fulham:focus .icon-bar-graph {
-    color: #0c0d0f;
+    color: #000;
 }
 
 .statcard-line-chart-fulham {
-    background-color: #0c0d0f;
+    background-color: #000;
 }
 
 .btn-strike-rate-club-fulham:hover,
 .btn-strike-rate-club-fulham:focus {
-    background-color: #cd0000;
-    color: #0c0d0f;
+    background-color: #CC0000;
+    color: #000;
 }
 
 .btn-strike-rate-club-fulham {
-    color: #cd0000;
+    color: #CC0000;
 }
 
 .statcard-leedsunited {
-    color: #0060A9;
-    background-color: #FFf;
+    color: #0073ff;
+    background-color: #FAF7F7;
 }
 
 .statcard-leedsunited .statcard-number {
@@ -808,13 +779,13 @@ button {
 }
 
 .statcard-desc.statcard-desc-leedsunited {
-    color: #FFE003;
-    font-weight: 600;
+    color: #ffea00;
 }
 
 .btn-strike-rate-leedsunited {
-    color: #fff;
-    border: 5px solid #fff;
+    color: #FAF7F7;
+    border: 2px solid #FAF7F7;
+    background-color: #0073ff;
 }
 
 .statcard-secondary-leedsunited {
@@ -823,39 +794,34 @@ button {
 
 .statcard-crest-leedsunited,
 .statcard-secondary-leedsunited {
-    background-color: #fff;
+    background-color: #FAF7F7;
 }
 
 .statcard-crest-leedsunited {
     border: 5px solid transparent;
 }
 
-.btn-strike-rate-leedsunited {
-    background-color: #0060A9;
-    border-width: 2px;
-}
-
 .btn-strike-rate-leedsunited .icon-bar-graph {
-    color: #ffe003;
+    color: #ffea00;
 }
 
 .btn-strike-rate-leedsunited:hover,
 .btn-strike-rate-leedsunited:focus {
-    background-color: #ffe003;
-    border-color: #0060a9;
+    background-color: #ffea00;
+    border-color: #FAF7F7;;
 }
 
 .btn-strike-rate-leedsunited:focus {
-    box-shadow: 0 0 0 2px #0060a9;
+    box-shadow: 0 0 0 2px #0073ff;
 }
 
 .btn-strike-rate-leedsunited:hover .icon-bar-graph,
 .btn-strike-rate-leedsunited:focus .icon-bar-graph {
-    color: #0060a9;
+    color: #0073ff;
 }
 
 .statcard-line-chart-leedsunited {
-    background-color: #0060a9;
+    background-color: #0073ff;
 }
 
 .btn-strike-rate-club-leedsunited {
@@ -865,82 +831,21 @@ button {
 .btn-strike-rate-club-leedsunited:hover,
 .btn-strike-rate-club-leedsunited:focus {
     background-color: #ffe003;
-    color: #0060a9;
-}
-
-.statcard-leicestercity {
-    color: #A49261;
-    background-color: #0000FF;
-}
-
-.btn-strike-rate-leicestercity {
-    color: #0000FF;
-    border: 5px solid #0000FF;
-}
-
-.btn-strike-rate-leicestercity {
-    border-width: 2px;
-}
-
-.statcard-secondary-leicestercity {
-    border: 2px solid transparent;
-}
-
-.statcard-crest-leicestercity,
-.statcard-secondary-leicestercity {
-    background-color: #0000FF;
-}
-
-.statcard-crest-leicestercity {
-    border: 5px solid transparent;
-}
-
-.btn-strike-rate-leicestercity {
-    background-color: #A49261;
-}
-
-.btn-strike-rate-leicestercity:hover,
-.btn-strike-rate-leicestercity:focus {
-    color: #a49261;
-    background-color: #00f;
-    border-color: #a49261;
-}
-
-.btn-strike-rate-leicestercity:focus {
-    box-shadow: 0 0 0 2px #a49261;
-}
-
-.statcard-crest-leicestercity>img,
-.statcard-crest-manchesterunited>img {
-    min-width: 46px;
-}
-
-.statcard-line-chart-leicestercity {
-    background-color: #a49261;
-}
-
-.btn-strike-rate-club-leicestercity {
-    color: #00f;
-}
-
-.btn-strike-rate-club-leicestercity:hover,
-.btn-strike-rate-club-leicestercity:focus {
-    background-color: #fff;
-    color: #a49261;
+    color: #0073ff;
 }
 
 .statcard-liverpool {
     color: #fff;
-    background-color: #D93142;
+    background-color: #E6001E;
 }
 
 .statcard-desc.statcard-desc-liverpool {
-    color: #3CA0BF;
+    color: #39403B;
 }
 
 .btn-strike-rate-liverpool {
-    color: #D93142;
-    border: 5px solid #D93142;
+    color: #E6001E;
+    border: 5px solid #E6001E;
 }
 
 .btn-strike-rate-liverpool {
@@ -957,7 +862,7 @@ button {
 
 .statcard-crest-liverpool,
 .statcard-secondary-liverpool {
-    background-color: #D93142;
+    background-color: #E6001E;
 }
 
 .btn-strike-rate-liverpool {
@@ -966,8 +871,8 @@ button {
 
 .btn-strike-rate-liverpool:hover,
 .btn-strike-rate-liverpool:focus {
-    background-color: #3ca0bf;
-    border-color: #FFf;
+    background-color: #39403B;
+    border-color: #E6001E;
 }
 
 .btn-strike-rate-liverpool:focus {
@@ -975,7 +880,7 @@ button {
 }
 
 .btn-strike-rate-liverpool .icon-bar-graph {
-    color: #3CA0BF;
+    color: #39403B;
 }
 
 .btn-strike-rate-liverpool:hover .icon-bar-graph,
@@ -985,7 +890,7 @@ button {
 
 .btn-strike-rate-club-liverpool:hover,
 .btn-strike-rate-club-liverpool:focus {
-    background-color: #3ca0bf;
+    background-color: #39403B;
     color: #fff;
 }
 
@@ -994,12 +899,12 @@ button {
 }
 
 .btn-strike-rate-club-liverpool {
-    color: #3ca0bf;
+    color: #39403B;
 }
 
 .statcard-manchestercity {
     color: #fff;
-    background-color: #9BCDFF;
+    background-color: #84BBFF;
 }
 
 .statcard-desc.statcard-desc-manchestercity {
@@ -1007,8 +912,8 @@ button {
 }
 
 .btn-strike-rate-manchestercity {
-    color: #9BCDFF;
-    border: 5px solid #9BCDFF;
+    color: #84BBFF;
+    border: 5px solid #84BBFF;
 }
 
 .btn-strike-rate-manchestercity {
@@ -1025,7 +930,7 @@ button {
 
 .statcard-crest-manchestercity,
 .statcard-secondary-manchestercity {
-    background-color: #9BCDFF;
+    background-color: #84BBFF;
 }
 
 .btn-strike-rate-manchestercity {
@@ -1035,7 +940,7 @@ button {
 .btn-strike-rate-manchestercity:hover,
 .btn-strike-rate-manchestercity:focus {
     background-color: #000;
-    border-color: #FFF;
+    border-color: #84BBFF;
 }
 
 .btn-strike-rate-manchestercity:focus {
@@ -1067,7 +972,7 @@ button {
 
 .statcard-manchesterunited {
     color: #fFF;
-    background-color: #FF0100;
+    background-color: #D9020D;
 }
 
 .statcard-desc.statcard-desc-manchesterunited {
@@ -1075,8 +980,8 @@ button {
 }
 
 .btn-strike-rate-manchesterunited {
-    color: #FF0100;
-    border: 2px solid #FF0100;
+    color: #D9020D;
+    border: 2px solid #D9020D;
 }
 
 .statcard-crest-manchesterunited {
@@ -1089,7 +994,7 @@ button {
 
 .statcard-crest-manchesterunited,
 .statcard-secondary-manchesterunited {
-    background-color: #FF0100;
+    background-color: #D9020D;
 }
 
 .btn-strike-rate-manchesterunited {
@@ -1098,9 +1003,9 @@ button {
 
 .btn-strike-rate-manchesterunited:hover,
 .btn-strike-rate-manchesterunited:focus {
-    color: #FFe500;
-    background-color: #fff;
-    border-color: #FFe500;
+    color: #FFF;
+    background-color: #FFe500;
+    border-color: #D9020D;
 }
 
 .btn-strike-rate-manchesterunited:focus {
@@ -1112,7 +1017,7 @@ button {
 }
 
 .btn-strike-rate-club-manchesterunited {
-    color: #ff0100;
+    color: #D9020D;
 }
 
 .btn-strike-rate-club-manchesterunited:hover,
@@ -1125,21 +1030,22 @@ button {
 .statcard-secondary-newcastleunited,
 .statcard-newcastleunited {
     background-color: #000000;
-    border: 1px solid #fff;
+    border: 1px solid #FCFCFC;
 }
 
 .statcard-newcastleunited {
-    color: #fFF;
+    color: #FCFCFC;
     border-right: none;
 }
 
 .statcard-desc.statcard-desc-newcastleunited {
-    color: #7FE2FC;
+    color: #91B8C8;
 }
 
 .btn-strike-rate-newcastleunited {
     color: #000000;
-    border: 5px solid #000000;
+    border: 4px solid #000;
+    background-color: #FCFCFC;
 }
 
 .statcard-crest-newcastleunited,
@@ -1148,19 +1054,11 @@ button {
     border-left: none;
 }
 
-.btn-strike-rate-newcastleunited {
-    background-color: #fff;
-}
-
-.btn-strike-rate-newcastleunited {
-    border: 3px solid transparent;
-}
-
 .btn-strike-rate-newcastleunited:hover,
 .btn-strike-rate-newcastleunited:focus {
-    color: #FFF;
-    background-color: #000;
-    border-color: #FFF;
+    color: #FCFCFC;
+    background-color: #91B8C8;
+    border-color: #000;
 }
 
 .btn-strike-rate-newcastleunited:focus {
@@ -1168,7 +1066,7 @@ button {
 }
 
 .statcard-line-chart-newcastleunited {
-    background-color: #fff;
+    background-color: #FCFCFC;
 }
 
 .btn-strike-rate-club-newcastleunited {
@@ -1177,133 +1075,8 @@ button {
 
 .btn-strike-rate-club-newcastleunited:hover,
 .btn-strike-rate-club-newcastleunited:focus {
-    background-color: #7fe2fc;
-    color: #fff;
-}
-
-.statcard-sheffieldunited,
-.statcard-crest-sheffieldunited {
-    color: #FF0100;
-    background-color: #FFf;
-    border: 2px solid #ff0100;
-}
-
-.statcard-crest-sheffieldunited {
-    border-width: 2px;
-    border-left: none;
-}
-
-.statcard-sheffieldunited {
-    border-right: none;
-}
-
-.statcard-desc.statcard-desc-sheffieldunited {
-    color: #000;
-    font-weight: 500;
-}
-
-.btn-strike-rate-sheffieldunited {
-    color: #FFf;
-    border: 2px solid#FFf;
-    background-color: #FF0100;
-}
-
-.statcard-secondary-sheffieldunited {
-    background-color: #FF0100;
-    border: 2px solid transparent;
-    border-left: none;
-}
-
-.btn-strike-rate-sheffieldunited:hover,
-.btn-strike-rate-sheffieldunited:focus {
-    color: #000;
-    background-color: #ff0100;
-    border-color: #000;
-}
-
-.btn-strike-rate-sheffieldunited:focus {
-    box-shadow: 0 0 0 2px #000;
-}
-
-.statcard-line-chart-sheffieldunited {
-    background-color: #ff0111;
-}
-
-.btn-strike-rate-club-sheffieldunited {
-    color: #fff;
-}
-
-.btn-strike-rate-club-sheffieldunited:hover,
-.btn-strike-rate-club-sheffieldunited:focus {
-    background-color: #000;
-    color: #ff0111;
-}
-
-.statcard-secondary-southampton,
-.statcard-southampton {
-    background-color: #FF0100;
-    border: 1px solid #f0f0f0;
-}
-
-.statcard-southampton {
-    color: #fFF;
-    border-right: none;
-}
-
-.statcard-desc.statcard-desc-southampton {
-    color: #000;
-}
-
-.btn-strike-rate-southampton {
-    color: #FF0100;
-    border: 3px solid#FF0100;
-}
-
-.statcard-crest-southampton,
-.statcard-secondary-southampton {
-    background-color: #FF0100;
-}
-
-.statcard-crest-southampton {
-    border: 1px solid #FFf;
-    border-left: none;
-}
-
-.btn-strike-rate-southampton {
-    background-color: #f0f0f0;
-}
-
-.btn-strike-rate-southampton:hover,
-.btn-strike-rate-southampton:focus {
-    background-color: #000;
-    border-color: #FFF;
-}
-
-.btn-strike-rate-southampton:focus {
-    box-shadow: 0 0 0 2px #fff;
-}
-
-.btn-strike-rate-southampton .icon-bar-graph {
-    color: #000;
-}
-
-.btn-strike-rate-southampton:hover .icon-bar-graph,
-.btn-strike-rate-southampton:focus .icon-bar-graph {
-    color: #fff;
-}
-
-.statcard-line-chart-southampton {
-    background-color: #fff;
-}
-
-.btn-strike-rate-club-southampton {
-    color: #ff0100;
-}
-
-.btn-strike-rate-club-southampton:hover,
-.btn-strike-rate-club-southampton:focus {
-    background-color: #000;
-    color: #fff;
+    background-color: #91B8C8;
+    color: #FCFCFC;
 }
 
 .statcard-tottenhamhotspur,
@@ -1313,7 +1086,7 @@ button {
 }
 
 .statcard-tottenhamhotspur {
-    color: #000060;
+    color: #001C58;
     border-right: none;
 }
 
@@ -1329,23 +1102,22 @@ button {
 
 .statcard-desc.statcard-desc-tottenhamhotspur {
     color: #D9CB52;
-    font-weight: 500;
 }
 
 .btn-strike-rate-tottenhamhotspur {
     color: #FBFBFB;
     border: 2px solid #FBFBFB;
-    background-color: #000060;
+    background-color: #001C58;
 }
 
 .btn-strike-rate-tottenhamhotspur:hover,
 .btn-strike-rate-tottenhamhotspur:focus {
     background-color: #d9cb52;
-    border-color: #000060;
+    border-color: #FBFBFB;
 }
 
 .btn-strike-rate-tottenhamhotspur:focus {
-    box-shadow: 0 0 0 2px #000060;
+    box-shadow: 0 0 0 2px #001C58;
 }
 
 .btn-strike-rate-tottenhamhotspur .icon-bar-graph {
@@ -1354,11 +1126,11 @@ button {
 
 .btn-strike-rate-tottenhamhotspur:hover .icon-bar-graph,
 .btn-strike-rate-tottenhamhotspur:focus .icon-bar-graph {
-    color: #000060;
+    color: #001C58;
 }
 
 .statcard-line-chart-tottenhamhotspur {
-    background-color: #000060;
+    background-color: #001C58;
 }
 
 .btn-strike-rate-club-tottenhamhotspur {
@@ -1371,167 +1143,432 @@ button {
     color: #000060;
 }
 
-.statcard-westbromwichalbion {
-    color: #FFFFFF;
-    background-color: #020B52;
+.statcard-hullcity {
+    color: #fff;
+    background-color: #F5A12D;
 }
 
-.btn-strike-rate-westbromwichalbion {
-    color: #020B52;
-    border: 2px solid #020B52;
+.statcard-desc.statcard-desc-hullcity {
+    color: #000;
 }
 
-.statcard-crest-westbromwichalbion,
-.statcard-secondary-westbromwichalbion {
-    background-color: #020B52;
-    border: 2px solid transparent;
-}
-
-.btn-strike-rate-westbromwichalbion {
+.btn-strike-rate-hullcity {
+    color: #F5A12D;
+    border: 2px solid #F5A12D;
     background-color: #fff;
 }
 
-.statcard-crest-westbromwichalbion {
-    border-width: 5px;
+.statcard-secondary-hullcity {
+    border: 2px solid transparent;
 }
 
-.btn-strike-rate-westbromwichalbion:hover,
-.btn-strike-rate-westbromwichalbion:focus {
-    color: #FFF;
-    background-color: #020b52;
-    border-color: #FFF;
+.statcard-crest-hullcity {
+    border: 5px solid transparent;
 }
 
-.btn-strike-rate-westbromwichalbion:focus {
+.statcard-crest-hullcity,
+.statcard-secondary-hullcity {
+    background-color: #F5A12D;
+}
+
+.btn-strike-rate-hullcity:hover,
+.btn-strike-rate-hullcity:focus {
+    background-color: #000;
+    border-color: #F5A12D;
+}
+
+.btn-strike-rate-hullcity:focus {
     box-shadow: 0 0 0 2px #fff;
 }
 
-.statcard-line-chart-westbromwichalbion {
+.btn-strike-rate-hullcity .icon-bar-graph {
+    color: #000;
+}
+
+.btn-strike-rate-hullcity:hover .icon-bar-graph,
+.btn-strike-rate-hullcity:focus .icon-bar-graph {
+    color: #fff;
+}
+
+.statcard-line-chart-hullcity {
     background-color: #fff;
 }
 
-.btn-strike-rate-club-westbromwichalbion {
-    color: #020b52;
+.btn-strike-rate-club-hullcity {
+    color: #F5A12D;
 }
 
-.btn-strike-rate-club-westbromwichalbion:hover,
-.btn-strike-rate-club-westbromwichalbion:focus {
-    background-color: #020b52;
+.btn-strike-rate-club-hullcity:hover,
+.btn-strike-rate-club-hullcity:focus {
+    background-color: #000;
     color: #fff;
-    border-top-left-radius: 3px;
-    border-bottom-left-radius: 3px;
-    margin: -3px;
-    border: 3px solid #fff;
 }
 
-.statcard-westhamunited {
-    color: #81C0FF;
-    background-color: #970714;
+.statcard-coventrycity {
+    color: #fff;
+    background-color: #42A7FF;
 }
 
-.btn-strike-rate-westhamunited {
-    color: #970714;
-    border: 2px solid #970714;
+.statcard-desc.statcard-desc-coventrycity {
+    color: #000;
 }
 
-.statcard-crest-westhamunited {
-    border-width: 5px;
+.btn-strike-rate-coventrycity {
+    color: #42A7FF;
+    border: 2px solid #42A7FF;
+    background-color: #fff;
 }
 
-.statcard-crest-westhamunited,
-.statcard-secondary-westhamunited {
-    background-color: #970714;
+.statcard-secondary-coventrycity {
     border: 2px solid transparent;
 }
 
-.btn-strike-rate-westhamunited {
-    background-color: #81C0FF;
+.statcard-crest-coventrycity {
+    border: 5px solid transparent;
 }
 
-.btn-strike-rate-westhamunited:hover,
-.btn-strike-rate-westhamunited:focus {
-    color: #81c0ff;
-    background-color: #970714;
-    border-color: #81c0ff;
+.statcard-crest-coventrycity,
+.statcard-secondary-coventrycity {
+    background-color: #42A7FF;
 }
 
-.btn-strike-rate-westhamunited:focus {
-    box-shadow: 0 0 0 2px #81c0ff;
+.btn-strike-rate-coventrycity:hover,
+.btn-strike-rate-coventrycity:focus {
+    background-color: #000;
+    border-color: #42A7FF;
 }
 
-.statcard-line-chart-westhamunited {
-    background-color: #81c0ff;
+.btn-strike-rate-coventrycity:focus {
+    box-shadow: 0 0 0 2px #fff;
 }
 
-.btn-strike-rate-club-westhamunited {
-    color: #970714;
+.btn-strike-rate-coventrycity .icon-bar-graph {
+    color: #42A7FF;
 }
 
-.btn-strike-rate-club-westhamunited:hover,
-.btn-strike-rate-club-westhamunited:focus {
-    background-color: #970714;
-    color: #81c0ff;
-    border-top-left-radius: 3px;
-    border-bottom-left-radius: 3px;
-    margin: -3px;
-    border: 3px solid #81c0ff;
+.btn-strike-rate-coventrycity:hover .icon-bar-graph,
+.btn-strike-rate-coventrycity:focus .icon-bar-graph {
+    color: #fff;
 }
 
-.statcard-wolverhamptonwanderers {
-    color: #000000;
-    background-color: #FF8400;
+.statcard-line-chart-coventrycity {
+    background-color: #fff;
 }
 
-.btn-strike-rate-wolverhamptonwanderers {
-    color: #FF8400;
-    border: 2px solid #FF8400;
+.btn-strike-rate-club-coventrycity {
+    color: #42A7FF;
 }
 
-.statcard-crest-wolverhamptonwanderers,
-.statcard-secondary-wolverhamptonwanderers {
-    background-color: #FF8400;
+.btn-strike-rate-club-coventrycity:hover,
+.btn-strike-rate-club-coventrycity:focus {
+    background-color: #000;
+    color: #fff;
+}
+
+.statcard-ipswichtown {
+    color: #fff;
+    background-color: #1100FF;
+}
+
+.statcard-desc.statcard-desc-ipswichtown {
+    color: #FF9900;
+}
+
+.btn-strike-rate-ipswichtown {
+    color: #1100FF;
+    border: 2px solid #1100FF;
+    background-color: #fff;
+}
+
+.statcard-secondary-ipswichtown {
     border: 2px solid transparent;
 }
 
-.btn-strike-rate-wolverhamptonwanderers {
+.statcard-crest-ipswichtown {
+    border: 5px solid transparent;
+}
+
+.statcard-crest-ipswichtown,
+.statcard-secondary-ipswichtown {
+    background-color: #1100FF;
+}
+
+.btn-strike-rate-ipswichtown:hover,
+.btn-strike-rate-ipswichtown:focus {
     background-color: #000;
+    border-color: #1100FF;
 }
 
-.statcard-crest-wolverhamptonwanderers {
-    border-width: 5px;
+.btn-strike-rate-ipswichtown:focus {
+    box-shadow: 0 0 0 2px #fff;
 }
 
-.btn-strike-rate-wolverhamptonwanderers {
-    border-color: transparent;
+.btn-strike-rate-ipswichtown .icon-bar-graph {
+    color: #1100FF;
 }
 
-.btn-strike-rate-wolverhamptonwanderers:hover,
-.btn-strike-rate-wolverhamptonwanderers:focus {
-    color: #000;
-    background-color: #ff8400;
-    border-color: #000;
+.btn-strike-rate-ipswichtown:hover .icon-bar-graph,
+.btn-strike-rate-ipswichtown:focus .icon-bar-graph {
+    color: #fff;
 }
 
-.btn-strike-rate-wolverhamptonwanderers:focus {
-    box-shadow: 0 0 0 2px #000;
+.statcard-line-chart-ipswichtown {
+    background-color: #fff;
 }
 
-.statcard-line-chart-wolverhamptonwanderers {
+.btn-strike-rate-club-ipswichtown {
+    color: #1100FF;
+}
+
+.btn-strike-rate-club-ipswichtown:hover,
+.btn-strike-rate-club-ipswichtown:focus {
     background-color: #000;
+    color: #fff;
 }
 
-.btn-strike-rate-club-wolverhamptonwanderers {
-    color: #ff8400;
+.statcard-sunderland {
+    color: #fff;
+    background-color: #EB172C;
 }
 
-.btn-strike-rate-club-wolverhamptonwanderers:hover,
-.btn-strike-rate-club-wolverhamptonwanderers:focus {
-    background-color: #ff8400;
+.statcard-desc.statcard-desc-sunderland {
+    color: #211E1E;
+}
+
+.btn-strike-rate-sunderland {
+    color: #EB172C;
+    border: 2px solid #EB172C;
+    background-color: #fff;
+}
+
+.statcard-secondary-sunderland {
+    border: 2px solid transparent;
+}
+
+.statcard-crest-sunderland {
+    border: 5px solid transparent;
+}
+
+.statcard-crest-sunderland,
+.statcard-secondary-sunderland {
+    background-color: #EB172C;
+}
+
+.btn-strike-rate-sunderland:hover,
+.btn-strike-rate-sunderland:focus {
+    background-color: #211E1E;
+    border-color: #EB172C;
+}
+
+.btn-strike-rate-sunderland:focus {
+    box-shadow: 0 0 0 2px #fff;
+}
+
+.btn-strike-rate-sunderland .icon-bar-graph {
+    color: #EB172C;
+}
+
+.btn-strike-rate-sunderland:hover .icon-bar-graph,
+.btn-strike-rate-sunderland:focus .icon-bar-graph {
+    color: #fff;
+}
+
+.statcard-line-chart-sunderland {
+    background-color: #fff;
+}
+
+.btn-strike-rate-club-sunderland {
+    color: #EB172C;
+}
+
+.btn-strike-rate-club-sunderland:hover,
+.btn-strike-rate-club-sunderland:focus {
+    background-color: #211E1E;
+    color: #fff;
+}
+
+.statcard-nottinghamforest {
+    color: #2E394E;
+    background-color: #E41927;
+}
+
+.statcard-desc.statcard-desc-nottinghamforest {
+    color: #E9E837;
+}
+
+.btn-strike-rate-nottinghamforest {
+    color: #E41927;
+    border: 2px solid #E41927;
+    background-color: #2E394E;
+}
+
+.statcard-secondary-nottinghamforest {
+    border: 2px solid transparent;
+}
+
+.statcard-crest-nottinghamforest {
+    border: 5px solid transparent;
+}
+
+.statcard-crest-nottinghamforest,
+.statcard-secondary-nottinghamforest {
+    background-color: #E41927;
+}
+
+.btn-strike-rate-nottinghamforest:hover,
+.btn-strike-rate-nottinghamforest:focus {
+    background-color: #E9E837;
+    border-color: #E41927;
+}
+
+.btn-strike-rate-nottinghamforest:focus {
+    box-shadow: 0 0 0 2px #2E394E;
+}
+
+.btn-strike-rate-nottinghamforest .icon-bar-graph {
+    color: #E41927;
+}
+
+.btn-strike-rate-nottinghamforest:hover .icon-bar-graph,
+.btn-strike-rate-nottinghamforest:focus .icon-bar-graph {
+    color: #2E394E;
+}
+
+.statcard-line-chart-nottinghamforest {
+    background-color: #2E394E;
+}
+
+.btn-strike-rate-club-nottinghamforest {
+    color: #E41927;
+}
+
+.btn-strike-rate-club-nottinghamforest:hover,
+.btn-strike-rate-club-nottinghamforest:focus {
+    background-color: #E9E837;
+    color: #2E394E;
+}
+
+.statcard-bournemouth {
+    color: #0C0D0F;
+    background-color: #BF0C10;
+}
+
+.statcard-desc.statcard-desc-bournemouth {
+    color: #BEA578;
+    font-weight: 500;
+}
+
+.btn-strike-rate-bournemouth {
+    color: #BF0C10;
+    border: 2px solid #BF0C10;
+    background-color: #0C0D0F;
+}
+
+.statcard-secondary-bournemouth {
+    border: 2px solid transparent;
+}
+
+.statcard-crest-bournemouth {
+    border: 5px solid transparent;
+}
+
+.statcard-crest-bournemouth,
+.statcard-secondary-bournemouth {
+    background-color: #BF0C10;
+}
+
+.btn-strike-rate-bournemouth:hover,
+.btn-strike-rate-bournemouth:focus {
+    background-color: #BEA578;
+    border-color: #BF0C10;
+}
+
+.btn-strike-rate-bournemouth:focus {
+    box-shadow: 0 0 0 2px #0C0D0F;
+}
+
+.btn-strike-rate-bournemouth .icon-bar-graph {
+    color: #BF0C10;
+}
+
+.btn-strike-rate-bournemouth:hover .icon-bar-graph,
+.btn-strike-rate-bournemouth:focus .icon-bar-graph {
+    color: #0C0D0F;
+}
+
+.statcard-line-chart-bournemouth {
+    background-color: #0C0D0F;
+}
+
+.btn-strike-rate-club-bournemouth {
+    color: #BF0C10;
+}
+
+.btn-strike-rate-club-bournemouth:hover,
+.btn-strike-rate-club-bournemouth:focus {
+    background-color: #BEA578;
+    color: #0C0D0F;
+}
+
+.statcard-brentford {
+    color: #FFF;
+    background-color: #ff0000;
+}
+
+.statcard-desc.statcard-desc-brentford {
     color: #000;
-    border-top-left-radius: 3px;
-    border-bottom-left-radius: 3px;
-    margin: -3px;
-    border: 3px solid #000;
+}
+
+.btn-strike-rate-brentford {
+    color: #ff0000;
+    border: 2px solid #ff0000;
+    background-color: #FFF;
+}
+
+.statcard-secondary-brentford {
+    border: 2px solid transparent;
+}
+
+.statcard-crest-brentford {
+    border: 5px solid transparent;
+}
+
+.statcard-crest-brentford,
+.statcard-secondary-brentford {
+    background-color: #ff0000;
+}
+
+.btn-strike-rate-brentford:hover,
+.btn-strike-rate-brentford:focus {
+    background-color: #000;
+    border-color: #ff0000;
+}
+
+.btn-strike-rate-brentford:focus {
+    box-shadow: 0 0 0 2px #FFF;
+}
+
+.btn-strike-rate-brentford .icon-bar-graph {
+    color: #ff0000;
+}
+
+.btn-strike-rate-brentford:hover .icon-bar-graph,
+.btn-strike-rate-brentford:focus .icon-bar-graph {
+    color: #FFF;
+}
+
+.statcard-line-chart-brentford {
+    background-color: #FFF;
+}
+
+.btn-strike-rate-club-brentford {
+    color: #ff0000;
+}
+
+.btn-strike-rate-club-brentford:hover,
+.btn-strike-rate-club-brentford:focus {
+    background-color: #000;
+    color: #FFF;
 }
 
 .fa-chart-line {
@@ -1571,6 +1608,7 @@ button {
 .btn-strike-rate {
     width: 100%;
     height: auto;
+    border-radius: 0.375rem;
 }
 
 .statcard-number-clubs {
@@ -1675,7 +1713,7 @@ path {
     border: 1px solid #434857;
 }
 
-.statcard-img-thfc {
+.statcard-img-tot {
     background-color: #fdfdfd;
     border: 1px solid transparent;
     margin-top: 8px;
@@ -1698,6 +1736,12 @@ path {
     background-color: #434857;
 }
 
+#scorers-strikerate .statcard-body-row,
+#scorers-strikevalue .statcard-body-row {
+    padding-top: 16px;
+    padding-bottom: 7px;
+}
+
 .statcard-canvas {
     min-height: 239px;
     border-bottom: none;
@@ -1710,7 +1754,8 @@ path {
 
 #clubs-strikerate .statcard-body-row,
 #clubs-strikevalue .statcard-body-row {
-    padding-top: 20px;
+    padding-top: 50px;
+    padding-bottom: 25px;
     border: none;
 }
 
@@ -1754,7 +1799,7 @@ path {
 }
 
 
-/* Custom iOS-style switch 
+/* Custom iOS-style switch
 Pure CSS custom switch component adapted from https://www.cssscript.com/ios-style-switches-bootstrap-4/ Please see README.md file for more info */
 
 .custom-switch .custom-switch-input+.custom-switch-btn:after {
@@ -1857,16 +1902,11 @@ Pure CSS custom switch component adapted from https://www.cssscript.com/ios-styl
 
 .aston-villa-crest-pane {
     background-image: url("../../assets/images/crests/aston_villa_fc_crest_\(2016\).svg");
-    background-size: 22px;
+    background-size: 20px;
 }
 
 .brighton-and-hove-albion-crest-pane {
     background-image: url("../../assets/images/crests/brighton_&_hove_albion_logo.svg");
-}
-
-.burnley-crest-pane {
-    background-image: url("../../assets/images/crests/burnley_f.c._logo.svg");
-    background-size: 24px;
 }
 
 .chelsea-crest-pane {
@@ -1892,10 +1932,6 @@ Pure CSS custom switch component adapted from https://www.cssscript.com/ios-styl
     background-size: 24px;
 }
 
-.leicester-city-crest-pane {
-    background-image: url("../../assets/images/crests/leicester_city_crest.svg");
-}
-
 .liverpool-crest-pane {
     background-image: url("../../assets/images/crests/liverpool_fc.svg");
     background-size: 24px;
@@ -1913,33 +1949,44 @@ Pure CSS custom switch component adapted from https://www.cssscript.com/ios-styl
     background-image: url("../../assets/images/crests/newcastle_united_logo.svg");
 }
 
-.sheffield-united-crest-pane {
-    background-image: url("../../assets/images/crests/sheffield_united_fc_logo.svg");
-}
-
-.southampton-crest-pane {
-    background-image: url("../../assets/images/crests/fc_southampton.svg");
-}
-
 .tottenham-hotspur-crest-pane {
     background-image: url("../../assets/images/crests/tottenham_hotspur_light.svg");
     background-size: 18px;
 }
 
-.west-bromwich-albion-crest-pane {
-    background-image: url("../../assets/images/crests/west_bromwich_albion.svg");
-    background-size: 24px;
+.bournemouth-crest-pane {
+    background-image: url("../../assets/images/crests/afc_bournemouth_crest.svg");
+    background-size: 22px;
 }
 
-.west-ham-united-crest-pane {
-    background-image: url("../../assets/images/crests/west_ham_united_fc_logo.svg");
-    background-size: 24px;
+.hull-city-crest-pane {
+    background-image: url("../../assets/images/crests/hull_city_fc_crest.svg");
+    background-size: 22px;
 }
 
-.wolverhampton-wanderers-crest-pane {
-    background-image: url("../../assets/images/crests/wolverhampton_wanderers.svg");
+.brentford-crest-pane {
+    background-image: url("../../assets/images/crests/brentford_fc_crest.svg");
 }
 
+.nottingham-forest-crest-pane {
+    background-image: url("../../assets/images/crests/nottingham_forest_fc_logo.svg");
+    background-size: 16px;
+}
+
+.coventry-city-crest-pane {
+    background-image: url("../../assets/images/crests/coventry_city_fc_crest.svg");
+    background-size: 22px;
+}
+
+.ipswich-town-crest-pane {
+    background-image: url("../../assets/images/crests/ipswich_town_fc_crest.svg");
+    background-size: 22px;
+}
+
+.sunderland-crest-pane {
+    background-image: url("../../assets/images/crests/sunderland_afc_logo.svg");
+    background-size: 31px;
+}
 
 /* Dashboards Menu */
 
@@ -2415,7 +2462,7 @@ Pure CSS custom switch component adapted from https://www.cssscript.com/ios-styl
 .vertical-align-center {
     /* To center vertically */
     display: table-cell;
-    vertical-align: middle;
+    vertical-align: middle !important;
     pointer-events: none;
 }
 
@@ -2651,7 +2698,8 @@ Pure CSS custom switch component adapted from https://www.cssscript.com/ios-styl
     }
     #clubs-strikerate .statcard-body-row,
     #clubs-strikevalue .statcard-body-row {
-        padding-top: unset;
+        padding-top: 31px;
+        padding-bottom: 14px;
     }
     .dropdown-toggle,
     .dropdown-menu {
@@ -3081,7 +3129,7 @@ Pure CSS custom switch component adapted from https://www.cssscript.com/ios-styl
     .hr-divider-nav a {
         width: 140px;
     }
-    /* Custom iOS-style switch 
+    /* Custom iOS-style switch
     Pure CSS custom switch component adapted from https://www.cssscript.com/ios-style-switches-bootstrap-4/ Please see README.md file for more info */
     .custom-switch {
         line-height: 16px;
@@ -3113,9 +3161,6 @@ Pure CSS custom switch component adapted from https://www.cssscript.com/ios-styl
     .aston-villa-crest-pane {
         background-size: 26px;
     }
-    .burnley-crest-pane {
-        background-size: 28px;
-    }
     .crystal-palace-crest-pane {
         background-size: 26px;
     }
@@ -3130,12 +3175,6 @@ Pure CSS custom switch component adapted from https://www.cssscript.com/ios-styl
     }
     .tottenham-hotspur-crest-pane {
         background-size: 22px;
-    }
-    .west-bromwich-albion-crest-pane {
-        background-size: 28px;
-    }
-    .west-ham-united-crest-pane {
-        background-size: 28px;
     }
     .table-responsive {
         width: 90%;
@@ -3209,6 +3248,11 @@ Pure CSS custom switch component adapted from https://www.cssscript.com/ios-styl
         font-size: 16px;
         padding: 0 16px;
     }
+    #clubs-strikerate .statcard-body-row,
+    #clubs-strikevalue .statcard-body-row {
+        padding-top: 66px;
+        padding-bottom: 32px;
+    }
 }
 
 @media (min-width: 1200px) {
@@ -3281,5 +3325,13 @@ Pure CSS custom switch component adapted from https://www.cssscript.com/ios-styl
         height: 52px;
         font-size: 26px;
         line-height: 52px;
+    }
+}
+
+@media (min-width: 1440px) {
+    #clubs-strikerate .statcard-body-row,
+    #clubs-strikevalue .statcard-body-row {
+        padding-top: 46px;
+        padding-bottom: 18px;
     }
 }
