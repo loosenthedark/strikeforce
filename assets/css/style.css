@@ -334,20 +334,24 @@ button {
     min-width: 50px;
 }
 
-.statcard-arsenal {
+.statcard-arsenal,
+.statcard-arsenalfc {
     color: #fff;
     background-color: #EF0107;
 }
 
-.statcard-desc.statcard-desc-arsenal {
+.statcard-desc.statcard-desc-arsenal,
+.statcard-desc.statcard-desc-arsenalfc {
     color: #9C824A;
 }
 
-.btn-strike-rate-arsenal {
+.btn-strike-rate-arsenal,
+.btn-strike-rate-arsenalfc {
     border: 5px solid #EF0107;
 }
 
-.btn-strike-rate-arsenal {
+.btn-strike-rate-arsenal,
+.btn-strike-rate-arsenalfc {
     color: #EF0107;
 }
 
@@ -396,45 +400,56 @@ button {
     justify-content: center;
 }
 
-.statcard-secondary-arsenal {
+.statcard-secondary-arsenal,
+.statcard-secondary-arsenalfc {
     background-color: #EF0107;
     border: 2px solid transparent;
 }
 
-.btn-strike-rate-arsenal {
+.btn-strike-rate-arsenal,
+.btn-strike-rate-arsenalfc {
     background-color: #fff;
 }
 
-.statcard-crest-arsenal {
+.statcard-crest-arsenal,
+.statcard-crest-arsenalfc {
     background-color: #EF0107;
     color: #fff;
 }
 
-.statcard-line-chart-arsenal {
+.statcard-line-chart-arsenal,
+.statcard-line-chart-arsenalfc {
     background-color: #fff;
 }
 
 .btn-strike-rate-arsenal:hover,
-.btn-strike-rate-arsenal:focus {
+.btn-strike-rate-arsenalfc:hover,
+.btn-strike-rate-arsenal:focus,
+.btn-strike-rate-arsenalfc:focus {
     background-color: #9C824A;
     border: 2px solid transparent;
 }
 
-.btn-strike-rate-arsenal:focus {
+.btn-strike-rate-arsenal:focus,
+.btn-strike-rate-arsenalfc:focus {
     color: #fff;
     box-shadow: 0 0 0 2px rgb(157, 131, 73);
 }
 
-.btn-strike-rate-arsenal {
+.btn-strike-rate-arsenal,
+.btn-strike-rate-arsenalfc {
     border-width: 2px;
 }
 
-.btn-strike-rate-club-arsenal {
+.btn-strike-rate-club-arsenal,
+.btn-strike-rate-club-arsenalfc {
     color: #EF0107;
 }
 
 .btn-strike-rate-club-arsenal:hover,
-.btn-strike-rate-club-arsenal:focus {
+.btn-strike-rate-club-arsenalfc:hover,
+.btn-strike-rate-club-arsenal:focus,
+.btn-strike-rate-club-arsenalfc:focus {
     background-color: #9C824A;
     color: #fff;
 }
@@ -549,55 +564,69 @@ button {
     color: #fff;
 }
 
-.statcard-chelsea {
+.statcard-chelsea,
+.statcard-chelseafc {
     color: #fff;
     background-color: #004793;
 }
 
-.statcard-desc.statcard-desc-chelsea {
+.statcard-desc.statcard-desc-chelsea,
+.statcard-desc.statcard-desc-chelseafc {
     color: #dba111;
 }
 
-.btn-strike-rate-chelsea {
+.btn-strike-rate-chelsea,
+.btn-strike-rate-chelseafc {
     color: #004793;
     border: 5px solid #004793;
 }
 
 .statcard-crest-chelsea,
-.statcard-secondary-chelsea {
+.statcard-crest-chelseafc,
+.statcard-secondary-chelsea,
+.statcard-secondary-chelseafc {
     background-color: #004793;
     border: 2px solid transparent;
 }
 
-.btn-strike-rate-chelsea {
+.btn-strike-rate-chelsea,
+.btn-strike-rate-chelseafc {
     background-color: #fff;
 }
 
-.btn-strike-rate-chelsea {
+.btn-strike-rate-chelsea,
+.btn-strike-rate-chelseafc {
     border-width: 2px;
 }
 
 .btn-strike-rate-chelsea:hover,
-.btn-strike-rate-chelsea:focus {
+.btn-strike-rate-chelseafc:hover,
+.btn-strike-rate-chelsea:focus,
+.btn-strike-rate-chelseafc:focus {
     color: #FFF;
     background-color: #DBA111;
     border-color: #004793;
 }
 
-.btn-strike-rate-chelsea:focus {
+.btn-strike-rate-chelsea:focus,
+.btn-strike-rate-chelseafc:focus {
     box-shadow: 0 0 0 2px #dba111;
 }
 
-.statcard-line-chart-chelsea {
+.statcard-line-chart-chelsea,
+.statcard-line-chart-chelseafc {
     background-color: #fff;
 }
 
-.btn-strike-rate-club-chelsea {
+.btn-strike-rate-club-chelsea,
+.btn-strike-rate-club-chelseafc {
     color: #004793;
 }
 
 .btn-strike-rate-club-chelsea:hover,
-.btn-strike-rate-club-chelsea:focus {
+.btn-strike-rate-club-chelseafc:hover,
+.btn-strike-rate-club-chelsea:focus,
+.btn-strike-rate-club-chelseafc:focus {
     background-color: #dba111;
     color: #fff;
 }
@@ -655,117 +684,149 @@ button {
     color: #C4122E;
 }
 
-.statcard-everton {
+.statcard-everton,
+.statcard-evertonfc {
     color: #fFF;
     background-color: #0052CC;
 }
 
-.statcard-desc.statcard-desc-everton {
+.statcard-desc.statcard-desc-everton,
+.statcard-desc.statcard-desc-evertonfc {
     color: #FFD900;
 }
 
-.btn-strike-rate-everton {
+.btn-strike-rate-everton,
+.btn-strike-rate-evertonfc {
     color: #0052CC;
     border: 5px solid #0052CC;
 }
 
 .statcard-crest-everton,
-.statcard-secondary-everton {
+.statcard-crest-evertonfc,
+.statcard-secondary-everton,
+.statcard-secondary-evertonfc {
     background-color: #0052CC;
     border: 2px solid transparent;
 }
 
-.btn-strike-rate-everton {
+.btn-strike-rate-everton,
+.btn-strike-rate-evertonfc {
     background-color: #fff;
 }
 
-.btn-strike-rate-everton {
+.btn-strike-rate-everton,
+.btn-strike-rate-evertonfc {
     border-width: 2px;
 }
 
 .btn-strike-rate-everton:hover,
-.btn-strike-rate-everton:focus {
+.btn-strike-rate-evertonfc:hover,
+.btn-strike-rate-everton:focus,
+.btn-strike-rate-evertonfc:focus {
     color: #FFF;
     background-color: #FFD900;
     border-color: #0052CC;
 }
 
-.btn-strike-rate-everton:focus {
+.btn-strike-rate-everton:focus,
+.btn-strike-rate-evertonfc:focus {
     box-shadow: 0 0 0 2px #FFD900;
 }
 
-.statcard-line-chart-everton {
+.statcard-line-chart-everton,
+.statcard-line-chart-evertonfc {
     background-color: #fff;
 }
 
-.btn-strike-rate-club-everton {
+.btn-strike-rate-club-everton,
+.btn-strike-rate-club-evertonfc {
     color: #0052CC;
 }
 
 .btn-strike-rate-club-everton:hover,
-.btn-strike-rate-club-everton:focus {
+.btn-strike-rate-club-evertonfc:hover,
+.btn-strike-rate-club-everton:focus,
+.btn-strike-rate-club-evertonfc:focus {
     background-color: #FFD900;
     color: #fff;
 }
 
-.statcard-fulham {
+.statcard-fulham,
+.statcard-fulhamfc {
     color: #000;
     background-color: #fff;
 }
 
-.statcard-desc.statcard-desc-fulham {
+.statcard-desc.statcard-desc-fulham,
+.statcard-desc.statcard-desc-fulhamfc {
     color: #CC0000;
 }
 
-.statcard-crest-fulham {
+.statcard-crest-fulham,
+.statcard-crest-fulhamfc {
     border: 5px solid transparent;
 }
 
 .statcard-secondary-fulham,
-.statcard-crest-fulham {
+.statcard-secondary-fulhamfc,
+.statcard-crest-fulham,
+.statcard-crest-fulhamfc {
     background-color: #fff;
 }
 
 .btn-strike-rate-fulham,
-.statcard-secondary-fulham {
+.btn-strike-rate-fulhamfc,
+.statcard-secondary-fulham,
+.statcard-secondary-fulhamfc {
     border: 2px solid #fff;
 }
 
-.btn-strike-rate-fulham {
+.btn-strike-rate-fulham,
+.btn-strike-rate-fulhamfc {
     background-color: #000;
     color: #fff;
 }
 
 .btn-strike-rate-fulham:hover,
-.btn-strike-rate-fulham:focus {
+.btn-strike-rate-fulhamfc:hover,
+.btn-strike-rate-fulham:focus,
+.btn-strike-rate-fulhamfc:focus {
     background-color: #CC0000;
     border-color: #fff;
 }
 
-.btn-strike-rate-fulham:focus {
+.btn-strike-rate-fulham:focus,
+.btn-strike-rate-fulhamfc:focus {
     box-shadow: 0 0 0 2px #000;
 }
 
-.btn-strike-rate-fulham .icon-bar-graph {
+.btn-strike-rate-fulham .icon-bar-graph,
+.btn-strike-rate-fulhamfc .icon-bar-graph {
     color: #CC0000;
 }
 
 .btn-strike-rate-fulham:hover .icon-bar-graph,
-.btn-strike-rate-fulham:focus .icon-bar-graph {
+.btn-strike-rate-fulhamfc:hover .icon-bar-graph,
+.btn-strike-rate-fulham:focus .icon-bar-graph,
+.btn-strike-rate-fulhamfc:focus .icon-bar-graph {
     color: #000;
 }
 
-.statcard-line-chart-fulham {
+.statcard-line-chart-fulham,
+.statcard-line-chart-fulhamfc {
     background-color: #000;
 }
 
 .btn-strike-rate-club-fulham:hover,
-.btn-strike-rate-club-fulham:focus {
+.btn-strike-rate-club-fulhamfc:hover,
+.btn-strike-rate-club-fulham:focus,
+.btn-strike-rate-club-fulhamfc:focus {
     background-color: #CC0000;
     color: #000;
 }
 
-.btn-strike-rate-club-fulham {
+.btn-strike-rate-club-fulham,
+.btn-strike-rate-club-fulhamfc {
     color: #CC0000;
 }
 
@@ -834,71 +895,90 @@ button {
     color: #0073ff;
 }
 
-.statcard-liverpool {
+.statcard-liverpool,
+.statcard-liverpoolfc {
     color: #fff;
     background-color: #E6001E;
 }
 
-.statcard-desc.statcard-desc-liverpool {
+.statcard-desc.statcard-desc-liverpool,
+.statcard-desc.statcard-desc-liverpoolfc {
     color: #39403B;
 }
 
-.btn-strike-rate-liverpool {
+.btn-strike-rate-liverpool,
+.btn-strike-rate-liverpoolfc {
     color: #E6001E;
     border: 5px solid #E6001E;
 }
 
-.btn-strike-rate-liverpool {
+.btn-strike-rate-liverpool,
+.btn-strike-rate-liverpoolfc {
     border-width: 2px;
 }
 
-.statcard-secondary-liverpool {
+.statcard-secondary-liverpool,
+.statcard-secondary-liverpoolfc {
     border: 2px solid transparent;
 }
 
-.statcard-crest-liverpool {
+.statcard-crest-liverpool,
+.statcard-crest-liverpoolfc {
     border: 5px solid transparent;
 }
 
 .statcard-crest-liverpool,
-.statcard-secondary-liverpool {
+.statcard-crest-liverpoolfc,
+.statcard-secondary-liverpool,
+.statcard-secondary-liverpoolfc {
     background-color: #E6001E;
 }
 
-.btn-strike-rate-liverpool {
+.btn-strike-rate-liverpool,
+.btn-strike-rate-liverpoolfc {
     background-color: #fff;
 }
 
 .btn-strike-rate-liverpool:hover,
-.btn-strike-rate-liverpool:focus {
+.btn-strike-rate-liverpoolfc:hover,
+.btn-strike-rate-liverpool:focus,
+.btn-strike-rate-liverpoolfc:focus {
     background-color: #39403B;
     border-color: #E6001E;
 }
 
-.btn-strike-rate-liverpool:focus {
+.btn-strike-rate-liverpool:focus,
+.btn-strike-rate-liverpoolfc:focus {
     box-shadow: 0 0 0 2px #fff;
 }
 
-.btn-strike-rate-liverpool .icon-bar-graph {
+.btn-strike-rate-liverpool .icon-bar-graph,
+.btn-strike-rate-liverpoolfc .icon-bar-graph {
     color: #39403B;
 }
 
 .btn-strike-rate-liverpool:hover .icon-bar-graph,
-.btn-strike-rate-liverpool:focus .icon-bar-graph {
+.btn-strike-rate-liverpoolfc:hover .icon-bar-graph,
+.btn-strike-rate-liverpool:focus .icon-bar-graph,
+.btn-strike-rate-liverpoolfc:focus .icon-bar-graph {
     color: #fff;
 }
 
 .btn-strike-rate-club-liverpool:hover,
-.btn-strike-rate-club-liverpool:focus {
+.btn-strike-rate-club-liverpoolfc:hover,
+.btn-strike-rate-club-liverpool:focus,
+.btn-strike-rate-club-liverpoolfc:focus {
     background-color: #39403B;
     color: #fff;
 }
 
-.statcard-line-chart-liverpool {
+.statcard-line-chart-liverpool,
+.statcard-line-chart-liverpoolfc {
     background-color: #fff;
 }
 
-.btn-strike-rate-club-liverpool {
+.btn-strike-rate-club-liverpool,
+.btn-strike-rate-club-liverpoolfc {
     color: #39403B;
 }
 
@@ -1326,63 +1406,80 @@ button {
     color: #fff;
 }
 
-.statcard-sunderland {
+.statcard-sunderland,
+.statcard-sunderlandafc {
     color: #fff;
     background-color: #EB172C;
 }
 
-.statcard-desc.statcard-desc-sunderland {
+.statcard-desc.statcard-desc-sunderland,
+.statcard-desc.statcard-desc-sunderlandafc {
     color: #211E1E;
 }
 
-.btn-strike-rate-sunderland {
+.btn-strike-rate-sunderland,
+.btn-strike-rate-sunderlandafc {
     color: #EB172C;
     border: 2px solid #EB172C;
     background-color: #fff;
 }
 
-.statcard-secondary-sunderland {
+.statcard-secondary-sunderland,
+.statcard-secondary-sunderlandafc {
     border: 2px solid transparent;
 }
 
-.statcard-crest-sunderland {
+.statcard-crest-sunderland,
+.statcard-crest-sunderlandafc {
     border: 5px solid transparent;
 }
 
 .statcard-crest-sunderland,
-.statcard-secondary-sunderland {
+.statcard-crest-sunderlandafc,
+.statcard-secondary-sunderland,
+.statcard-secondary-sunderlandafc {
     background-color: #EB172C;
 }
 
 .btn-strike-rate-sunderland:hover,
-.btn-strike-rate-sunderland:focus {
+.btn-strike-rate-sunderlandafc:hover,
+.btn-strike-rate-sunderland:focus,
+.btn-strike-rate-sunderlandafc:focus {
     background-color: #211E1E;
     border-color: #EB172C;
 }
 
-.btn-strike-rate-sunderland:focus {
+.btn-strike-rate-sunderland:focus,
+.btn-strike-rate-sunderlandafc:focus {
     box-shadow: 0 0 0 2px #fff;
 }
 
-.btn-strike-rate-sunderland .icon-bar-graph {
+.btn-strike-rate-sunderland .icon-bar-graph,
+.btn-strike-rate-sunderlandafc .icon-bar-graph {
     color: #EB172C;
 }
 
 .btn-strike-rate-sunderland:hover .icon-bar-graph,
-.btn-strike-rate-sunderland:focus .icon-bar-graph {
+.btn-strike-rate-sunderlandafc:hover .icon-bar-graph,
+.btn-strike-rate-sunderland:focus .icon-bar-graph,
+.btn-strike-rate-sunderlandafc:focus .icon-bar-graph {
     color: #fff;
 }
 
-.statcard-line-chart-sunderland {
+.statcard-line-chart-sunderland,
+.statcard-line-chart-sunderlandafc {
     background-color: #fff;
 }
 
-.btn-strike-rate-club-sunderland {
+.btn-strike-rate-club-sunderland,
+.btn-strike-rate-club-sunderlandafc {
     color: #EB172C;
 }
 
 .btn-strike-rate-club-sunderland:hover,
-.btn-strike-rate-club-sunderland:focus {
+.btn-strike-rate-club-sunderlandafc:hover,
+.btn-strike-rate-club-sunderland:focus,
+.btn-strike-rate-club-sunderlandafc:focus {
     background-color: #211E1E;
     color: #fff;
 }
@@ -1448,125 +1545,159 @@ button {
     color: #2E394E;
 }
 
-.statcard-bournemouth {
+.statcard-bournemouth,
+.statcard-afcbournemouth {
     color: #0C0D0F;
     background-color: #BF0C10;
 }
 
-.statcard-desc.statcard-desc-bournemouth {
+.statcard-desc.statcard-desc-bournemouth,
+.statcard-desc.statcard-desc-afcbournemouth {
     color: #BEA578;
     font-weight: 500;
 }
 
-.btn-strike-rate-bournemouth {
+.btn-strike-rate-bournemouth,
+.btn-strike-rate-afcbournemouth {
     color: #BF0C10;
     border: 2px solid #BF0C10;
     background-color: #0C0D0F;
 }
 
-.statcard-secondary-bournemouth {
+.statcard-secondary-bournemouth,
+.statcard-secondary-afcbournemouth {
     border: 2px solid transparent;
 }
 
-.statcard-crest-bournemouth {
+.statcard-crest-bournemouth,
+.statcard-crest-afcbournemouth {
     border: 5px solid transparent;
 }
 
 .statcard-crest-bournemouth,
-.statcard-secondary-bournemouth {
+.statcard-crest-afcbournemouth,
+.statcard-secondary-bournemouth,
+.statcard-secondary-afcbournemouth {
     background-color: #BF0C10;
 }
 
 .btn-strike-rate-bournemouth:hover,
-.btn-strike-rate-bournemouth:focus {
+.btn-strike-rate-afcbournemouth:hover,
+.btn-strike-rate-bournemouth:focus,
+.btn-strike-rate-afcbournemouth:focus {
     background-color: #BEA578;
     border-color: #BF0C10;
 }
 
-.btn-strike-rate-bournemouth:focus {
+.btn-strike-rate-bournemouth:focus,
+.btn-strike-rate-afcbournemouth:focus {
     box-shadow: 0 0 0 2px #0C0D0F;
 }
 
-.btn-strike-rate-bournemouth .icon-bar-graph {
+.btn-strike-rate-bournemouth .icon-bar-graph,
+.btn-strike-rate-afcbournemouth .icon-bar-graph {
     color: #BF0C10;
 }
 
 .btn-strike-rate-bournemouth:hover .icon-bar-graph,
-.btn-strike-rate-bournemouth:focus .icon-bar-graph {
+.btn-strike-rate-afcbournemouth:hover .icon-bar-graph,
+.btn-strike-rate-bournemouth:focus .icon-bar-graph,
+.btn-strike-rate-afcbournemouth:focus .icon-bar-graph {
     color: #0C0D0F;
 }
 
-.statcard-line-chart-bournemouth {
+.statcard-line-chart-bournemouth,
+.statcard-line-chart-afcbournemouth {
     background-color: #0C0D0F;
 }
 
-.btn-strike-rate-club-bournemouth {
+.btn-strike-rate-club-bournemouth,
+.btn-strike-rate-club-afcbournemouth {
     color: #BF0C10;
 }
 
 .btn-strike-rate-club-bournemouth:hover,
-.btn-strike-rate-club-bournemouth:focus {
+.btn-strike-rate-club-afcbournemouth:hover,
+.btn-strike-rate-club-bournemouth:focus,
+.btn-strike-rate-club-afcbournemouth:focus {
     background-color: #BEA578;
     color: #0C0D0F;
 }
 
-.statcard-brentford {
+.statcard-brentford,
+.statcard-brentfordfc {
     color: #FFF;
     background-color: #ff0000;
 }
 
-.statcard-desc.statcard-desc-brentford {
+.statcard-desc.statcard-desc-brentford,
+.statcard-desc.statcard-desc-brentfordfc {
     color: #000;
 }
 
-.btn-strike-rate-brentford {
+.btn-strike-rate-brentford,
+.btn-strike-rate-brentfordfc {
     color: #ff0000;
     border: 2px solid #ff0000;
     background-color: #FFF;
 }
 
-.statcard-secondary-brentford {
+.statcard-secondary-brentford,
+.statcard-secondary-brentfordfc {
     border: 2px solid transparent;
 }
 
-.statcard-crest-brentford {
+.statcard-crest-brentford,
+.statcard-crest-brentfordfc {
     border: 5px solid transparent;
 }
 
 .statcard-crest-brentford,
-.statcard-secondary-brentford {
+.statcard-crest-brentfordfc,
+.statcard-secondary-brentford,
+.statcard-secondary-brentfordfc {
     background-color: #ff0000;
 }
 
 .btn-strike-rate-brentford:hover,
-.btn-strike-rate-brentford:focus {
+.btn-strike-rate-brentfordfc:hover,
+.btn-strike-rate-brentford:focus,
+.btn-strike-rate-brentfordfc:focus {
     background-color: #000;
     border-color: #ff0000;
 }
 
-.btn-strike-rate-brentford:focus {
+.btn-strike-rate-brentford:focus,
+.btn-strike-rate-brentfordfc:focus {
     box-shadow: 0 0 0 2px #FFF;
 }
 
-.btn-strike-rate-brentford .icon-bar-graph {
+.btn-strike-rate-brentford .icon-bar-graph,
+.btn-strike-rate-brentfordfc .icon-bar-graph {
     color: #ff0000;
 }
 
 .btn-strike-rate-brentford:hover .icon-bar-graph,
-.btn-strike-rate-brentford:focus .icon-bar-graph {
+.btn-strike-rate-brentfordfc:hover .icon-bar-graph,
+.btn-strike-rate-brentford:focus .icon-bar-graph,
+.btn-strike-rate-brentfordfc:focus .icon-bar-graph {
     color: #FFF;
 }
 
-.statcard-line-chart-brentford {
+.statcard-line-chart-brentford,
+.statcard-line-chart-brentfordfc {
     background-color: #FFF;
 }
 
-.btn-strike-rate-club-brentford {
+.btn-strike-rate-club-brentford,
+.btn-strike-rate-club-brentfordfc {
     color: #ff0000;
 }
 
 .btn-strike-rate-club-brentford:hover,
-.btn-strike-rate-club-brentford:focus {
+.btn-strike-rate-club-brentfordfc:hover,
+.btn-strike-rate-club-brentford:focus,
+.btn-strike-rate-club-brentfordfc:focus {
     background-color: #000;
     color: #FFF;
 }
@@ -1576,6 +1707,15 @@ button {
     line-height: 74px;
 }
 
+.fa-face-grin-squint-tears {
+    font-size: 32px;
+    animation: spinner 1.5s linear infinite;
+    color: #D9020D;
+}
+
+@keyframes spinner {
+  to { transform: rotate(360deg); }
+}
 
 /* UI */
 
@@ -1773,7 +1913,6 @@ path {
     font-size: 14px;
 }
 
-#statcard-value-statm,
 #statcard-player-value-stat {
     margin-left: -25px;
 }
@@ -1867,10 +2006,6 @@ Pure CSS custom switch component adapted from https://www.cssscript.com/ios-styl
     width: 17%;
 }
 
-.leaderboard-table tr:first-child th:nth-child(5) {
-    width: 34%;
-}
-
 #my-table tr:first-child th:nth-child(5) {
     width: 17%;
 }
@@ -1895,7 +2030,7 @@ Pure CSS custom switch component adapted from https://www.cssscript.com/ios-styl
     position: relative;
 }
 
-.arsenal-crest-pane {
+.arsenal-fc-crest-pane {
     background-image: url("../../assets/images/crests/arsenal_fc.svg");
     background-size: 24px;
 }
@@ -1909,7 +2044,7 @@ Pure CSS custom switch component adapted from https://www.cssscript.com/ios-styl
     background-image: url("../../assets/images/crests/brighton_&_hove_albion_logo.svg");
 }
 
-.chelsea-crest-pane {
+.chelsea-fc-crest-pane {
     background-image: url("../../assets/images/crests/chelsea_fc.svg");
 }
 
@@ -1918,11 +2053,11 @@ Pure CSS custom switch component adapted from https://www.cssscript.com/ios-styl
     background-size: 22px;
 }
 
-.everton-crest-pane {
+.everton-fc-crest-pane {
     background-image: url("../../assets/images/crests/everton_fc_logo.svg");
 }
 
-.fulham-crest-pane {
+.fulham-fc-crest-pane {
     background-image: url("../../assets/images/crests/fulham_fc_\(shield\).svg");
     background-size: 22px;
 }
@@ -1932,7 +2067,7 @@ Pure CSS custom switch component adapted from https://www.cssscript.com/ios-styl
     background-size: 24px;
 }
 
-.liverpool-crest-pane {
+.liverpool-fc-crest-pane {
     background-image: url("../../assets/images/crests/liverpool_fc.svg");
     background-size: 24px;
 }
@@ -1954,7 +2089,7 @@ Pure CSS custom switch component adapted from https://www.cssscript.com/ios-styl
     background-size: 18px;
 }
 
-.bournemouth-crest-pane {
+.afc-bournemouth-crest-pane {
     background-image: url("../../assets/images/crests/afc_bournemouth_crest.svg");
     background-size: 22px;
 }
@@ -1964,7 +2099,7 @@ Pure CSS custom switch component adapted from https://www.cssscript.com/ios-styl
     background-size: 22px;
 }
 
-.brentford-crest-pane {
+.brentford-fc-crest-pane {
     background-image: url("../../assets/images/crests/brentford_fc_crest.svg");
 }
 
@@ -1983,7 +2118,7 @@ Pure CSS custom switch component adapted from https://www.cssscript.com/ios-styl
     background-size: 22px;
 }
 
-.sunderland-crest-pane {
+.sunderland-afc-crest-pane {
     background-image: url("../../assets/images/crests/sunderland_afc_logo.svg");
     background-size: 31px;
 }
@@ -3155,46 +3290,50 @@ Pure CSS custom switch component adapted from https://www.cssscript.com/ios-styl
         height: 30px;
         background-size: 30px;
     }
-    .arsenal-crest-pane {
-        background-size: 28px;
-    }
-    .aston-villa-crest-pane {
-        background-size: 26px;
-    }
+    .aston-villa-crest-pane,
+    .fulham-fc-crest-pane,
     .crystal-palace-crest-pane {
-        background-size: 26px;
+        background-size: 24px;
     }
-    .fulham-crest-pane {
+    .arsenal-fc-crest-pane,
+    .afc-bournemouth-crest-pane,
+    .coventry-city-crest-pane,
+    .hull-city-crest-pane,
+    .leeds-united-crest-pane,
+    .ipswich-town-crest-pane,
+    .liverpool-fc-crest-pane {
         background-size: 26px;
-    }
-    .leeds-united-crest-pane {
-        background-size: 28px;
     }
     .liverpool-crest-pane {
         background-size: 28px;
     }
+    .sunderland-afc-crest-pane {
+        background-size: 34px;
+    }
+    .nottingham-forest-crest-pane {
+        background-size: 18px;
+    }
     .tottenham-hotspur-crest-pane {
-        background-size: 22px;
+        background-size: 20px;
     }
     .table-responsive {
         width: 90%;
         margin-left: 5%;
     }
     .leaderboard-table tr:first-child th:nth-child(2) {
-        width: 40%;
+        width: 32%;
     }
     .leaderboard-table tr:first-child th:nth-child(3) {
-        width: 14%;
+        width: 10%;
     }
     .leaderboard-table tr:first-child th:nth-child(4) {
-        width: 14%;
+        width: 17.5%;
     }
     #my-table tr:first-child th:nth-child(5) {
-        width: 14%;
+        width: 17.5%;
     }
-    #my-second-table tr:first-child th:nth-child(5),
-    #my-third-table tr:first-child th:nth-child(5) {
-        width: 28%;
+    .leaderboard-table tr:first-child th:nth-child(5) {
+        width: 36%;
     }
     .sidebar-nav-about,
     .sidebar-nav-contact {
@@ -3250,8 +3389,13 @@ Pure CSS custom switch component adapted from https://www.cssscript.com/ios-styl
     }
     #clubs-strikerate .statcard-body-row,
     #clubs-strikevalue .statcard-body-row {
-        padding-top: 66px;
-        padding-bottom: 32px;
+        padding-top: 56px;
+        padding-bottom: 25px;
+    }
+    #scorers-strikerate .statcard-body-row,
+    #scorers-strikevalue .statcard-body-row {
+        padding-top: 13px;
+        padding-bottom: 6px;
     }
 }
 
@@ -3326,12 +3470,18 @@ Pure CSS custom switch component adapted from https://www.cssscript.com/ios-styl
         font-size: 26px;
         line-height: 52px;
     }
+    #statcard-player-value-stat {
+        margin-left: -18px;
+    }
 }
 
 @media (min-width: 1440px) {
     #clubs-strikerate .statcard-body-row,
     #clubs-strikevalue .statcard-body-row {
-        padding-top: 46px;
-        padding-bottom: 18px;
+        padding-top: 55px;
+        padding-bottom: 26px;
+    }
+    #statcard-player-value-stat {
+        margin-left: -10px;
     }
 }
