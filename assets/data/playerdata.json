@@ -4,6 +4,10 @@
     "pens": "1"
   },
   {
+    "name": "Nicolas Jackson",
+    "pens": "0"
+  },
+  {
     "name": "Dominic Calvert-Lewin",
     "pens": "1"
   },
@@ -28,19 +32,39 @@
     "pens": "0"
   },
   {
+    "name": "Morgan Rogers",
+    "pens": "0"
+  },
+  {
     "name": "Evanilson",
     "pens": "0"
   },
   {
-    "name": "Nicolas Jackson",
+    "name": "Alysson",
     "pens": "0"
+  },
+  {
+    "name": "Pascal Groß",
+    "pens": "2"
   },
   {
     "name": "Bruno Fernandes",
     "pens": "2"
   },
   {
-    "name": "Morgan Rogers",
+    "name": "Kai Havertz",
+    "pens": "1"
+  },
+  {
+    "name": "Martin Ødegaard",
+    "pens": "1"
+  },
+  {
+    "name": "Bryan Mbeumo",
+    "pens": "0"
+  },
+  {
+    "name": "Jean-Philippe Mateta",
     "pens": "0"
   },
   {
@@ -52,19 +76,11 @@
     "pens": "0"
   },
   {
-    "name": "Pascal Groß",
-    "pens": "2"
-  },
-  {
-    "name": "Kai Havertz",
+    "name": "Keane Lewis-Potter",
     "pens": "0"
   },
   {
     "name": "Noah Okafor",
-    "pens": "0"
-  },
-  {
-    "name": "Bryan Mbeumo",
     "pens": "0"
   },
   {
@@ -80,7 +96,11 @@
     "pens": "0"
   },
   {
-    "name": "Keane Lewis-Potter",
+    "name": "Cole Palmer",
+    "pens": "1"
+  },
+  {
+    "name": "Liam Delap",
     "pens": "0"
   },
   {
@@ -96,7 +116,7 @@
     "pens": "0"
   },
   {
-    "name": "Alysson",
+    "name": "Charalampos Kostoulas",
     "pens": "0"
   },
   {
@@ -108,15 +128,11 @@
     "pens": "0"
   },
   {
-    "name": "Martin Ødegaard",
-    "pens": "0"
-  },
-  {
     "name": "Justin Kluivert",
     "pens": "0"
   },
   {
-    "name": "Jean-Philippe Mateta",
+    "name": "Dan Ndoye",
     "pens": "0"
   },
   {
@@ -144,16 +160,20 @@
     "pens": "0"
   },
   {
+    "name": "Wilson Isidor",
+    "pens": "0"
+  },
+  {
     "name": "Matheus Cunha",
+    "pens": "0"
+  },
+  {
+    "name": "Bruno Guimarães",
     "pens": "0"
   },
   {
     "name": "Yéremy Pino",
     "pens": "0"
-  },
-  {
-    "name": "Cole Palmer",
-    "pens": "1"
   },
   {
     "name": "Leif Davis",
@@ -164,16 +184,12 @@
     "pens": "0"
   },
   {
-    "name": "Liam Delap",
-    "pens": "0"
+    "name": "Enzo Le Fée",
+    "pens": "3"
   },
   {
     "name": "Enzo Fernández",
     "pens": "0"
-  },
-  {
-    "name": "Enzo Le Fée",
-    "pens": "3"
   },
   {
     "name": "Yasin Ayari",
@@ -196,7 +212,531 @@
     "pens": "0"
   },
   {
-    "name": "Charalampos Kostoulas",
+    "name": "Johan Manzambi",
+    "pens": "0"
+  },
+  {
+    "name": "John McGinn",
+    "pens": "1"
+  },
+  {
+    "name": "Dango Ouattara",
+    "pens": "0"
+  },
+  {
+    "name": "Diego Gómez",
+    "pens": "0"
+  },
+  {
+    "name": "Jaidon Anthony",
+    "pens": "0"
+  },
+  {
+    "name": "Maxim De Cuyper",
+    "pens": "0"
+  },
+  {
+    "name": "Julio Enciso",
+    "pens": "0"
+  },
+  {
+    "name": "Antoine Semenyo",
+    "pens": "0"
+  },
+  {
+    "name": "Brandon Thomas-Asante",
+    "pens": "0"
+  },
+  {
+    "name": "Joe Willock",
+    "pens": "0"
+  },
+  {
+    "name": "Johan Manzambi",
+    "pens": "0"
+  },
+  {
+    "name": "Jack Clarke",
+    "pens": "1"
+  },
+  {
+    "name": "Josh King",
+    "pens": "0"
+  },
+  {
+    "name": "Dominic Solanke",
+    "pens": "0"
+  },
+  {
+    "name": "Noni Madueke",
+    "pens": "0"
+  },
+  {
+    "name": "Sean Longstaff",
+    "pens": "0"
+  },
+  {
+    "name": "Johan Manzambi",
+    "pens": "0"
+  },
+  {
+    "name": "João Gomes",
+    "pens": "0"
+  },
+  {
+    "name": "Anthony Elanga",
+    "pens": "0"
+  },
+  {
+    "name": "Jordan Henderson",
+    "pens": "0"
+  },
+  {
+    "name": "Fábio Carvalho",
+    "pens": "0"
+  },
+  {
+    "name": "Gabriel",
+    "pens": "0"
+  },
+  {
+    "name": "Kristoffer Ajer",
+    "pens": "0"
+  },
+  {
+    "name": "Jan Paul van Hecke",
+    "pens": "0"
+  },
+  {
+    "name": "Levi Colwill",
+    "pens": "0"
+  },
+  {
+    "name": "Zian Flemming",
+    "pens": "1"
+  },
+  {
+    "name": "Tyrick Mitchell",
+    "pens": "0"
+  },
+  {
+    "name": "Florentino",
+    "pens": "0"
+  },
+  {
+    "name": "Eberechi Eze",
+    "pens": "0"
+  },
+  {
+    "name": "Estêvão",
+    "pens": "0"
+  },
+  {
+    "name": "Tatsuhiro Sakamoto",
+    "pens": "0"
+  },
+  {
+    "name": "Igor Jesus",
+    "pens": "0"
+  },
+  {
+    "name": "Malick Yalcouyé",
+    "pens": "0"
+  },
+  {
+    "name": "Callum Wilson",
+    "pens": "0"
+  },
+  {
+    "name": "Taiwo Awoniyi",
+    "pens": "0"
+  },
+  {
+    "name": "Matias Fernandez-Pardo",
+    "pens": "0"
+  },
+  {
+    "name": "Brian Madjo",
+    "pens": "0"
+  },
+  {
+    "name": "Josko Gvardiol",
+    "pens": "0"
+  },
+  {
+    "name": "Iliman Ndiaye",
+    "pens": "0"
+  },
+  {
+    "name": "Bradley Barcola",
+    "pens": "0"
+  },
+  {
+    "name": "Daichi Kamada",
+    "pens": "0"
+  },
+  {
+    "name": "Abdoul Ouattara",
+    "pens": "0"
+  },
+  {
+    "name": "Jacob Murphy",
+    "pens": "0"
+  },
+  {
+    "name": "Riccardo Calafiori",
+    "pens": "0"
+  },
+  {
+    "name": "Mohammed Kudus",
+    "pens": "0"
+  },
+  {
+    "name": "Jérémy Doku",
+    "pens": "0"
+  },
+  {
+    "name": "Cody Gakpo",
+    "pens": "0"
+  },
+  {
+    "name": "Elliot Anderson",
+    "pens": "0"
+  },
+  {
+    "name": "Regan Slater",
+    "pens": "0"
+  },
+  {
+    "name": "Trai Hume",
+    "pens": "1"
+  },
+  {
+    "name": "Emiliano Buendía",
+    "pens": "0"
+  },
+  {
+    "name": "Ibrahim Mbaye",
+    "pens": "0"
+  },
+  {
+    "name": "Phil Foden",
+    "pens": "0"
+  },
+  {
+    "name": "William Osula",
+    "pens": "0"
+  },
+  {
+    "name": "Patrick Dorgu",
+    "pens": "0"
+  },
+  {
+    "name": "Alex Scott",
+    "pens": "0"
+  },
+  {
+    "name": "Alex Iwobi",
+    "pens": "0"
+  },
+  {
+    "name": "James Justin",
+    "pens": "0"
+  },
+  {
+    "name": "Neco Williams",
+    "pens": "0"
+  },
+  {
+    "name": "James Hill",
+    "pens": "0"
+  },
+  {
+    "name": "Lewis Hall",
+    "pens": "0"
+  },
+  {
+    "name": "Adam Wharton",
+    "pens": "0"
+  },
+  {
+    "name": "Michael Kayode",
+    "pens": "0"
+  },
+  {
+    "name": "Luka Vušković",
+    "pens": "0"
+  },
+  {
+    "name": "Youri Tielemans",
+    "pens": "0"
+  },
+  {
+    "name": "Yoane Wissa",
+    "pens": "0"
+  },
+  {
+    "name": "Marc Guéhi",
+    "pens": "0"
+  },
+  {
+    "name": "Malick Thiaw",
+    "pens": "0"
+  },
+  {
+    "name": "Nilson Angulo",
+    "pens": "0"
+  },
+  {
+    "name": "Jay Dasilva",
+    "pens": "0"
+  },
+  {
+    "name": "Omar Marmoush",
+    "pens": "0"
+  },
+  {
+    "name": "Romeo Lavia",
+    "pens": "0"
+  },
+  {
+    "name": "Rio Ngumoha",
+    "pens": "0"
+  },
+  {
+    "name": "James Tarkowski",
+    "pens": "0"
+  },
+  {
+    "name": "Yegor Yarmolyuk",
+    "pens": "0"
+  },
+  {
+    "name": "Eddie Nketiah",
+    "pens": "1"
+  },
+  {
+    "name": "Oscar Bobb",
+    "pens": "0"
+  },
+  {
+    "name": "Moisés Caicedo",
+    "pens": "0"
+  },
+  {
+    "name": "Chema Andrés",
+    "pens": "0"
+  },
+  {
+    "name": "Sidiki Chérif",
+    "pens": "0"
+  },
+  {
+    "name": "Luke Shaw",
+    "pens": "0"
+  },
+  {
+    "name": "Sorba Thomas",
+    "pens": "0"
+  },
+  {
+    "name": "Tim Iroegbunam",
+    "pens": "0"
+  },
+  {
+    "name": "Lucas Gourna-Douath",
+    "pens": "0"
+  },
+  {
+    "name": "Ainsley Maitland-Niles",
+    "pens": "0"
+  },
+  {
+    "name": "Luca Williams-Barnett",
+    "pens": "0"
+  },
+  {
+    "name": "Dara O'Shea",
+    "pens": "0"
+  },
+  {
+    "name": "Tyrique George",
+    "pens": "0"
+  },
+  {
+    "name": "Anan Khalaili",
+    "pens": "0"
+  },
+  {
+    "name": "Rayan",
+    "pens": "0"
+  },
+  {
+    "name": "Semi Ajayi",
+    "pens": "0"
+  },
+  {
+    "name": "Jayden Bogle",
+    "pens": "0"
+  },
+  {
+    "name": "Alexis MacAllister",
+    "pens": "0"
+  },
+  {
+    "name": "Gonzalo García",
+    "pens": "0"
+  },
+  {
+    "name": "Anton Stach",
+    "pens": "0"
+  },
+  {
+    "name": "Archie Gray",
+    "pens": "0"
+  },
+  {
+    "name": "César Palacios",
+    "pens": "0"
+  },
+  {
+    "name": "Jair Cunha",
+    "pens": "0"
+  },
+  {
+    "name": "Brenden Aaronson",
+    "pens": "0"
+  },
+  {
+    "name": "Ezri Konsa",
+    "pens": "0"
+  },
+  {
+    "name": "Daizen Maeda",
+    "pens": "0"
+  },
+  {
+    "name": "Jefferson Lerma",
+    "pens": "0"
+  },
+  {
+    "name": "Joshua Zirkzee",
+    "pens": "0"
+  },
+  {
+    "name": "Conor Gallagher",
+    "pens": "0"
+  },
+  {
+    "name": "Mohamed-Ali Cho",
+    "pens": "0"
+  },
+  {
+    "name": "Nobel Mendy",
+    "pens": "0"
+  },
+  {
+    "name": "Lewis Dunk",
+    "pens": "0"
+  },
+  {
+    "name": "Kenny Tete",
+    "pens": "0"
+  },
+  {
+    "name": "Luke O'Nien",
+    "pens": "0"
+  },
+  {
+    "name": "Ryan Sessegnon",
+    "pens": "0"
+  },
+  {
+    "name": "Jurriën Timber",
+    "pens": "0"
+  },
+  {
+    "name": "Jacob Ramsey",
+    "pens": "0"
+  },
+  {
+    "name": "Hugo Larsson",
+    "pens": "0"
+  },
+  {
+    "name": "Stephen Mfuni",
+    "pens": "0"
+  },
+  {
+    "name": "Leon Goretzka",
+    "pens": "0"
+  },
+  {
+    "name": "Chuba Akpom",
+    "pens": "0"
+  },
+  {
+    "name": "Sven Botman",
+    "pens": "0"
+  },
+  {
+    "name": "Jake O'Brien",
+    "pens": "0"
+  },
+  {
+    "name": "Mathys Tel",
+    "pens": "0"
+  },
+  {
+    "name": "Ryan Yates",
+    "pens": "0"
+  },
+  {
+    "name": "Yann Gboho",
+    "pens": "0"
+  },
+  {
+    "name": "Amine Adli",
+    "pens": "0"
+  },
+  {
+    "name": "Lucas Bergvall",
+    "pens": "0"
+  },
+  {
+    "name": "Tyler Dibling",
+    "pens": "0"
+  },
+  {
+    "name": "Bazoumana Touré",
+    "pens": "0"
+  },
+  {
+    "name": "Joe Gelhardt",
+    "pens": "0"
+  },
+  {
+    "name": "Jaouen Hadjam",
+    "pens": "0"
+  },
+  {
+    "name": "Ben Chilwell",
+    "pens": "0"
+  },
+  {
+    "name": "Ellis Simms",
+    "pens": "0"
+  },
+  {
+    "name": "Benjamin Šeško",
+    "pens": "0"
+  },
+  {
+    "name": "Ben Davies",
+    "pens": "0"
+  },
+  {
+    "name": "Liam Millar",
     "pens": "0"
   }
 ]
